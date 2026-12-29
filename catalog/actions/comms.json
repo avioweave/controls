@@ -1,0 +1,20 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "comms",
+  "label": "Radio",
+  "help": "Radio and talking.",
+  "actions": [
+    {
+      "id": "comms.ptt",
+      "type": "button",
+      "label": "Radio push-to-talk",
+      "help": "Transmit while held."
+    },
+    {
+      "id": "comms.swap-frequency",
+      "type": "momentary",
+      "label": "Swap active/standby frequency"
+    }
+  ]
+}

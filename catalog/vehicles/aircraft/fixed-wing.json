@@ -1,0 +1,36 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/fixed-wing",
+  "parent": "aircraft",
+  "name": "Fixed-wing airplane",
+  "description": "Airplanes with wings: flaps, gear, trim.",
+  "bindings": {
+    "keyboard": {
+      "flight.flaps": [
+        {
+          "control": "key:F7",
+          "mode": "next"
+        },
+        {
+          "control": "key:BracketRight",
+          "mode": "next"
+        },
+        {
+          "control": "key:F6",
+          "mode": "prev"
+        },
+        {
+          "control": "key:BracketLeft",
+          "mode": "prev"
+        }
+      ],
+      "flight.gear": [
+        {
+          "control": "key:KeyG",
+          "mode": "next"
+        }
+      ]
+    }
+  }
+}

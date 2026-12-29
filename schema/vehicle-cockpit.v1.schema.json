@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avioweave.github.io/controls/schema/vehicle-cockpit.v1.schema.json",
+  "title": "AvioWeave vehicle cockpit config, version 1",
+  "description": "What the cockpit designer saves per vehicle and what AvioWeave sims use for the first-person view: the pilot's eye point, the dashboard layout, and which on-screen controls map to which actions. Spec: https://github.com/avioweave/controls/blob/main/docs/COCKPIT-CONFIG.md",
+  "type": "object",
+  "required": ["format", "version", "vehicleType", "eye"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": "avioweave-vehicle-cockpit" },
+    "version": { "const": 1 },
+    "vehicleType": { "type": "string", "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)*$", "description": "AvioWeave Controls vehicle type id, e.g. aircraft/fixed-wing/light-single" },
+    "name": { "type": "string" },
+    "source": {
+      "type": "object",
+      "properties": { "app": { "type": "string" }, "preset": { "type": "string" }, "layoutName": { "type": "string" }, "exported": { "type": "string" } }
+    },
+    "eye": {
+      "type": "object",
+      "required": ["position"],
+      "properties": {
+        "reference": { "enum": ["vehicle-default", "model-origin"], "default": "vehicle-default", "description": "vehicle-default: position is an offset from the sim's own pilot eye point for this vehicle; model-origin: position is measured from the vehicle model's origin" },
+        "model": { "type": "string", "description": "Which 3D model the position belongs to when reference is model-origin" },
+        "position": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3, "description": "meters: x = pilot's right, y = up, z = toward the tail (forward is -z, as in three.js)" },
+        "look": {
+          "type": "object",
+          "properties": { "yaw": { "type": "number", "description": "degrees, + = right" }, "pitch": { "type": "number", "description": "degrees, + = up" } }
+        },
+        "fov": { "type": "number", "minimum": 20, "maximum": 120, "description": "vertical field of view, degrees" },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "yaw": { "$ref": "#/$defs/range" },
+            "pitch": { "$ref": "#/$defs/range" },
+            "lean": { "type": "object", "properties": { "x": { "$ref": "#/$defs/range" }, "y": { "$ref": "#/$defs/range" }, "z": { "$ref": "#/$defs/range" } } }
+          }
+        }
+      }
+    },
+    "panel": {
+      "type": "object",
+      "description": "The dashboard as built: millimeters",
+      "properties": {
+        "width": { "type": "number" }, "height": { "type": "number" },
+        "distance": { "type": "number", "description": "eye to panel face along the view, mm" },
+        "eyeAbove": { "type": "number", "description": "eye height above the panel's center, mm" },
+        "tilt": { "type": "number", "description": "panel leans back from vertical, degrees" },
+        "units": { "enum": ["mm", "in", "cm"] }
+      }
+    },
+    "instruments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type"],
+        "properties": {
+          "id": { "type": "string" }, "type": { "type": "string" }, "title": { "type": "string" },
+          "rect": { "$ref": "#/$defs/rect" },
+          "reads": { "type": "array", "items": { "type": "string" } },
+          "controls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id"],
+              "properties": {
+                "id": { "type": "string" }, "label": { "type": "string" }, "kind": { "type": "string" },
+                "field": { "type": "string" }, "action": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "devices": {
+      "type": "array",
+      "description": "USB hardware placed on the panel",
+      "items": {
+        "type": "object",
+        "properties": { "id": { "type": "string" }, "device": { "type": "string" }, "deviceClass": { "type": "string" }, "rect": { "$ref": "#/$defs/rect" } }
+      }
+    },
+    "layout": { "type": "object", "description": "The designer's own layout (format avioweave-cockpit-layout), so the panel can be redrawn" }
+  },
+  "$defs": {
+    "range": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+    "rect": { "type": "object", "properties": { "x": { "type": "number" }, "y": { "type": "number" }, "w": { "type": "number" }, "h": { "type": "number" } } }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "ui",
+  "label": "Sim and menus",
+  "help": "Menus, maps and sim settings.",
+  "actions": [
+    {
+      "id": "ui.menu",
+      "type": "momentary",
+      "label": "Menu / close panels"
+    },
+    {
+      "id": "ui.pause",
+      "type": "momentary",
+      "label": "Pause"
+    },
+    {
+      "id": "ui.map",
+      "type": "momentary",
+      "label": "Mini map"
+    },
+    {
+      "id": "ui.hud",
+      "type": "momentary",
+      "label": "Hide/show the HUD"
+    },
+    {
+      "id": "ui.night",
+      "type": "momentary",
+      "label": "Night on/off"
+    },
+    {
+      "id": "ui.weather",
+      "type": "momentary",
+      "label": "Next weather"
+    },
+    {
+      "id": "ui.fog",
+      "type": "momentary",
+      "label": "More fog"
+    },
+    {
+      "id": "ui.copy-position",
+      "type": "momentary",
+      "label": "Copy location"
+    },
+    {
+      "id": "ui.debug",
+      "type": "momentary",
+      "label": "Debug readout"
+    }
+  ]
+}

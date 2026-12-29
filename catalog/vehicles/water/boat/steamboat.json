@@ -1,0 +1,49 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "water/boat/steamboat",
+  "parent": "water/boat",
+  "name": "Steamboat",
+  "description": "A riverboat with a landing stage, bell, whistle and calliope.",
+  "sim": {
+    "kinds": [
+      "steamboat"
+    ]
+  },
+  "cockpit": {
+    "designerPresets": [
+      "steamboat"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "water.stage": [
+        {
+          "control": "key:KeyL"
+        }
+      ],
+      "water.calliope": [
+        {
+          "control": "key:KeyO"
+        }
+      ],
+      "common.doors": null
+    },
+    "gamepad": {
+      "water.stage": [
+        {
+          "control": "button:2"
+        }
+      ],
+      "water.calliope": [
+        {
+          "control": "button:4"
+        }
+      ]
+    }
+  },
+  "include": [
+    "water.stage",
+    "water.calliope"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "ground",
+  "parent": "base",
+  "name": "Ground vehicle",
+  "description": "Road vehicles: steering wheel, pedals, gears.",
+  "domains": [
+    "ground"
+  ],
+  "bindings": {
+    "keyboard": {
+      "ground.steer": [
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
+        },
+        {
+          "control": "key:KeyD",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        }
+      ],
+      "ground.accelerate": [
+        {
+          "control": "key:KeyW",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": 1
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "key:KeyS",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": 1
+        }
+      ],
+      "ground.handbrake": [
+        {
+          "control": "key:Space"
+        }
+      ],
+      "ground.reverse": [
+        {
+          "control": "key:KeyX"
+        }
+      ],
+      "ground.horn": [
+        {
+          "control": "key:KeyB",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "ground.headlights": [
+        {
+          "control": "key:KeyL",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "ground.snap-to-road": [
+        {
+          "control": "key:KeyT"
+        }
+      ],
+      "ground.shift": [
+        {
+          "control": "key:KeyE",
+          "value": 1
+        },
+        {
+          "control": "key:KeyQ",
+          "value": -1
+        }
+      ],
+      "ground.look-back": [
+        {
+          "control": "key:KeyV",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    },
+    "gamepad": {
+      "ground.steer": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "ground.accelerate": [
+        {
+          "control": "button:7"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "button:6"
+        }
+      ],
+      "ground.handbrake": [
+        {
+          "control": "button:0"
+        }
+      ],
+      "ground.reverse": [
+        {
+          "control": "button:2"
+        }
+      ],
+      "ground.horn": [
+        {
+          "control": "button:10"
+        }
+      ],
+      "ground.shift": [
+        {
+          "control": "button:5",
+          "value": 1
+        },
+        {
+          "control": "button:4",
+          "value": -1
+        }
+      ]
+    },
+    "yoke": {
+      "ground.steer": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "ground.accelerate": [
+        {
+          "control": "axis:pitch",
+          "range": "lower"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "axis:pitch",
+          "range": "upper"
+        }
+      ],
+      "ground.horn": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "ground.shift": [
+        {
+          "control": "button:6",
+          "value": 1
+        },
+        {
+          "control": "button:5",
+          "value": -1
+        }
+      ]
+    },
+    "rudder-pedals": {
+      "ground.accelerate": [
+        {
+          "control": "axis:right-brake"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "axis:left-brake"
+        }
+      ]
+    },
+    "hotas-stick": {
+      "ground.steer": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "ground.horn": [
+        {
+          "control": "button:1"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "ground.accelerate": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "axis:right"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "ground.accelerate": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "axis:lever-2"
+        }
+      ],
+      "ground.reverse": [
+        {
+          "control": "button:LEVER1_A"
+        }
+      ],
+      "ground.headlights": [
+        {
+          "control": "switch:3",
+          "mode": "follow"
+        }
+      ],
+      "ground.handbrake": [
+        {
+          "control": "switch:5"
+        }
+      ]
+    },
+    "power-levers": {
+      "ground.accelerate": [
+        {
+          "control": "axis:throttle"
+        }
+      ],
+      "ground.brake": [
+        {
+          "control": "axis:mixture"
+        }
+      ]
+    }
+  }
+}

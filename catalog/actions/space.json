@@ -1,0 +1,83 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "space",
+  "label": "Spacecraft",
+  "help": "Six degrees of freedom: translate and rotate on every axis.",
+  "actions": [
+    {
+      "id": "space.rotate-pitch",
+      "type": "axis",
+      "label": "Rotate: pitch",
+      "help": "Pull back = nose up.",
+      "deadzone": 0.04,
+      "curve": 0.3
+    },
+    {
+      "id": "space.rotate-yaw",
+      "type": "axis",
+      "label": "Rotate: yaw",
+      "help": "Right = +1.",
+      "deadzone": 0.05,
+      "curve": 0.3
+    },
+    {
+      "id": "space.rotate-roll",
+      "type": "axis",
+      "label": "Rotate: roll",
+      "help": "Right = +1.",
+      "deadzone": 0.04,
+      "curve": 0.3
+    },
+    {
+      "id": "space.translate-x",
+      "type": "axis",
+      "label": "Translate: right/left",
+      "help": "Right = +1.",
+      "deadzone": 0.05
+    },
+    {
+      "id": "space.translate-y",
+      "type": "axis",
+      "label": "Translate: up/down",
+      "help": "Up = +1.",
+      "deadzone": 0.05
+    },
+    {
+      "id": "space.translate-z",
+      "type": "axis",
+      "label": "Translate: forward/back",
+      "help": "Forward = +1.",
+      "deadzone": 0.05
+    },
+    {
+      "id": "space.throttle",
+      "type": "half-axis",
+      "label": "Main engine throttle",
+      "help": "Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "space.boost",
+      "type": "button",
+      "label": "Boost",
+      "help": "While held."
+    },
+    {
+      "id": "space.flight-assist",
+      "type": "toggle",
+      "label": "Flight assist (dampers)",
+      "initial": true
+    },
+    {
+      "id": "space.landing-gear",
+      "type": "toggle",
+      "label": "Landing gear"
+    },
+    {
+      "id": "space.dock",
+      "type": "momentary",
+      "label": "Dock / undock"
+    }
+  ]
+}

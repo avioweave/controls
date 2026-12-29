@@ -1,0 +1,163 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "base",
+  "name": "Any vehicle",
+  "description": "The root of the tree: camera, menus and radio for every vehicle.",
+  "domains": [
+    "camera",
+    "ui",
+    "comms",
+    "common"
+  ],
+  "bindings": {
+    "keyboard": {
+      "ui.menu": [
+        {
+          "control": "key:Escape"
+        }
+      ],
+      "ui.map": [
+        {
+          "control": "key:KeyM"
+        }
+      ],
+      "ui.hud": [
+        {
+          "control": "key:KeyH"
+        }
+      ],
+      "ui.night": [
+        {
+          "control": "key:KeyN"
+        }
+      ],
+      "ui.weather": [
+        {
+          "control": "key:KeyK"
+        }
+      ],
+      "ui.fog": [
+        {
+          "control": "key:KeyJ"
+        }
+      ],
+      "ui.copy-position": [
+        {
+          "control": "key:KeyY"
+        }
+      ],
+      "ui.debug": [
+        {
+          "control": "key:F3"
+        },
+        {
+          "control": "key:Backquote"
+        }
+      ],
+      "ui.pause": [
+        {
+          "control": "key:Pause"
+        }
+      ],
+      "camera.toggle-view": [
+        {
+          "control": "key:KeyC"
+        }
+      ],
+      "camera.zoom": [
+        {
+          "control": "key:Equal",
+          "value": 1
+        },
+        {
+          "control": "key:NumpadAdd",
+          "value": 1
+        },
+        {
+          "control": "key:Minus",
+          "value": -1
+        },
+        {
+          "control": "key:NumpadSubtract",
+          "value": -1
+        }
+      ],
+      "camera.look-x": [
+        {
+          "control": "key:Numpad4",
+          "value": -1
+        },
+        {
+          "control": "key:Numpad6",
+          "value": 1
+        }
+      ],
+      "camera.look-y": [
+        {
+          "control": "key:Numpad2",
+          "value": -1
+        },
+        {
+          "control": "key:Numpad8",
+          "value": 1
+        }
+      ],
+      "camera.recenter": [
+        {
+          "control": "key:Numpad5"
+        }
+      ],
+      "comms.ptt": [
+        {
+          "control": "key:KeyZ"
+        }
+      ],
+      "common.doors": [
+        {
+          "control": "key:KeyO"
+        }
+      ]
+    },
+    "gamepad": {
+      "camera.look-x": [
+        {
+          "control": "axis:2"
+        }
+      ],
+      "camera.look-y": [
+        {
+          "control": "axis:3",
+          "invert": true
+        }
+      ],
+      "camera.toggle-view": [
+        {
+          "control": "button:3"
+        }
+      ],
+      "camera.recenter": [
+        {
+          "control": "button:11"
+        }
+      ],
+      "ui.menu": [
+        {
+          "control": "button:9"
+        }
+      ],
+      "ui.map": [
+        {
+          "control": "button:8"
+        }
+      ]
+    },
+    "mouse": {
+      "comms.ptt": [
+        {
+          "control": "button:3"
+        }
+      ]
+    }
+  }
+}

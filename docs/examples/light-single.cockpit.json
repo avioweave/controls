@@ -1,0 +1,780 @@
+{
+  "$schema": "https://avioweave.github.io/controls/schema/vehicle-cockpit.v1.schema.json",
+  "format": "avioweave-vehicle-cockpit",
+  "version": 1,
+  "vehicleType": "aircraft/fixed-wing/light-single",
+  "name": "Classic trainer",
+  "source": {
+    "app": "AvioWeave Cockpit Designer 0.4.2",
+    "preset": "classic-trainer",
+    "layoutName": "Classic trainer",
+    "exported": "2026-12-29T22:02:03.289Z"
+  },
+  "eye": {
+    "reference": "vehicle-default",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "look": {
+      "yaw": 0,
+      "pitch": -8
+    },
+    "fov": 60,
+    "limits": {
+      "yaw": [
+        -150,
+        150
+      ],
+      "pitch": [
+        -60,
+        70
+      ],
+      "lean": {
+        "x": [
+          -0.15,
+          0.15
+        ],
+        "y": [
+          -0.05,
+          0.1
+        ],
+        "z": [
+          -0.2,
+          0.15
+        ]
+      }
+    }
+  },
+  "panel": {
+    "width": 463.6,
+    "height": 332.5,
+    "distance": 700,
+    "eyeAbove": 98.4,
+    "tilt": 0,
+    "units": "in"
+  },
+  "instruments": [
+    {
+      "id": "g1",
+      "type": "compass",
+      "title": "Magnetic compass",
+      "rect": {
+        "x": 12.7,
+        "y": 19.6,
+        "w": 82.6,
+        "h": 68.8
+      },
+      "reads": [
+        "compassHeading",
+        "heading"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g2",
+      "type": "airspeed",
+      "title": "Airspeed",
+      "rect": {
+        "x": 101.6,
+        "y": 12.7,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "airspeed"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g3",
+      "type": "attitude",
+      "title": "Attitude",
+      "rect": {
+        "x": 190.5,
+        "y": 12.7,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "pitch",
+        "bank",
+        "attitudeAdjust"
+      ],
+      "controls": [
+        {
+          "id": "adjust",
+          "label": "Miniature airplane adjust knob",
+          "kind": "knob",
+          "field": "attitudeAdjust",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "type": "altimeter",
+      "title": "Altimeter",
+      "rect": {
+        "x": 279.4,
+        "y": 12.7,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "altitude",
+        "baro"
+      ],
+      "controls": [
+        {
+          "id": "baro",
+          "label": "Pressure setting knob (inches of mercury)",
+          "kind": "knob",
+          "field": "baro",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "type": "clock",
+      "title": "Clock",
+      "rect": {
+        "x": 379.4,
+        "y": 23.8,
+        "w": 60.3,
+        "h": 60.3
+      },
+      "reads": [
+        "time",
+        "timerRunning",
+        "timerStart",
+        "timerHold"
+      ],
+      "controls": [
+        {
+          "id": "stopwatch",
+          "label": "Stopwatch: start / stop / reset",
+          "kind": "button",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "type": "suction",
+      "title": "Suction",
+      "rect": {
+        "x": 23.8,
+        "y": 112.7,
+        "w": 60.3,
+        "h": 60.3
+      },
+      "reads": [
+        "suction"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g7",
+      "type": "turn-coordinator",
+      "title": "Turn coordinator",
+      "rect": {
+        "x": 101.6,
+        "y": 101.6,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "turnRate",
+        "slip"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g8",
+      "type": "heading",
+      "title": "Heading indicator",
+      "rect": {
+        "x": 190.5,
+        "y": 101.6,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "heading",
+        "dgError",
+        "headingBug"
+      ],
+      "controls": [
+        {
+          "id": "align",
+          "label": "Align knob: turn the card to match the magnetic compass",
+          "kind": "knob",
+          "field": "dgError",
+          "action": null
+        },
+        {
+          "id": "bug",
+          "label": "Heading bug knob",
+          "kind": "knob",
+          "field": "headingBug",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "type": "vertical-speed",
+      "title": "Vertical speed",
+      "rect": {
+        "x": 279.4,
+        "y": 101.6,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "verticalSpeed"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g10",
+      "type": "vor",
+      "title": "VOR / CDI",
+      "rect": {
+        "x": 368.3,
+        "y": 101.6,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "navCourse",
+        "navBearing",
+        "glideslope"
+      ],
+      "controls": [
+        {
+          "id": "obs",
+          "label": "OBS knob: set the course",
+          "kind": "knob",
+          "field": "navCourse",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "type": "ammeter",
+      "title": "Ammeter / voltmeter",
+      "rect": {
+        "x": 23.8,
+        "y": 201.6,
+        "w": 60.3,
+        "h": 60.3
+      },
+      "reads": [
+        "amps",
+        "volts"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g12",
+      "type": "tachometer",
+      "title": "Tachometer",
+      "rect": {
+        "x": 101.6,
+        "y": 190.5,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "rpm"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g13",
+      "type": "oil",
+      "title": "Oil",
+      "rect": {
+        "x": 201.6,
+        "y": 201.6,
+        "w": 60.3,
+        "h": 60.3
+      },
+      "reads": [
+        "oilTemp",
+        "oilPressure"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g14",
+      "type": "fuel",
+      "title": "Fuel",
+      "rect": {
+        "x": 290.5,
+        "y": 201.6,
+        "w": 60.3,
+        "h": 60.3
+      },
+      "reads": [
+        "fuelLeft",
+        "fuelRight"
+      ],
+      "controls": []
+    },
+    {
+      "id": "g15",
+      "type": "magnetos",
+      "title": "Magnetos / key",
+      "rect": {
+        "x": 368.3,
+        "y": 190.5,
+        "w": 82.6,
+        "h": 82.6
+      },
+      "reads": [
+        "magnetos"
+      ],
+      "controls": [
+        {
+          "id": "key",
+          "label": "Ignition key (click left / right half to turn)",
+          "kind": "knob",
+          "field": "magnetos",
+          "action": "engine.magnetos"
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "type": "switches",
+      "title": "Switch row",
+      "rect": {
+        "x": 148.6,
+        "y": 279.4,
+        "w": 166.3,
+        "h": 31.8
+      },
+      "reads": [
+        "master",
+        "avionics1",
+        "avionics2",
+        "beacon",
+        "navLights",
+        "strobe",
+        "taxiLight",
+        "landingLight",
+        "fuelPump",
+        "pitotHeat"
+      ],
+      "controls": [
+        {
+          "id": "master",
+          "label": "MASTER switch",
+          "kind": "switch",
+          "field": "master",
+          "action": "electrical.battery"
+        },
+        {
+          "id": "avionics1",
+          "label": "AVIONICS 1 switch",
+          "kind": "switch",
+          "field": "avionics1",
+          "action": "electrical.avionics-1"
+        },
+        {
+          "id": "avionics2",
+          "label": "AVIONICS 2 switch",
+          "kind": "switch",
+          "field": "avionics2",
+          "action": "electrical.avionics-2"
+        },
+        {
+          "id": "beacon",
+          "label": "BEACON switch",
+          "kind": "switch",
+          "field": "beacon",
+          "action": "lights.beacon"
+        },
+        {
+          "id": "navLights",
+          "label": "NAV switch",
+          "kind": "switch",
+          "field": "navLights",
+          "action": "lights.nav"
+        },
+        {
+          "id": "strobe",
+          "label": "STROBE switch",
+          "kind": "switch",
+          "field": "strobe",
+          "action": "lights.strobe"
+        },
+        {
+          "id": "taxiLight",
+          "label": "TAXI switch",
+          "kind": "switch",
+          "field": "taxiLight",
+          "action": "lights.taxi"
+        },
+        {
+          "id": "landingLight",
+          "label": "LAND switch",
+          "kind": "switch",
+          "field": "landingLight",
+          "action": "lights.landing"
+        },
+        {
+          "id": "fuelPump",
+          "label": "FUEL PUMP switch",
+          "kind": "switch",
+          "field": "fuelPump",
+          "action": "engine.fuel-pump"
+        },
+        {
+          "id": "pitotHeat",
+          "label": "PITOT HEAT switch",
+          "kind": "switch",
+          "field": "pitotHeat",
+          "action": "systems.pitot-heat"
+        }
+      ]
+    }
+  ],
+  "devices": [],
+  "layout": {
+    "format": "avioweave-cockpit-layout",
+    "version": 3,
+    "name": "Classic trainer",
+    "units": "in",
+    "panel": {
+      "width": 463.55,
+      "height": 332.486,
+      "radius": 6.35,
+      "color": "#20252b"
+    },
+    "grid": {
+      "pitch": 6.35,
+      "show": true,
+      "snap": true
+    },
+    "machine": {
+      "preset": "hobby-pro",
+      "materialW": 508,
+      "materialH": 457.2,
+      "cutW": 495.29999999999995,
+      "cutH": 279.4,
+      "margin": 6,
+      "thickness": 3.175,
+      "kerf": 0.2,
+      "web": 6,
+      "passthrough": false
+    },
+    "tiling": {
+      "joint": "backer",
+      "seamsX": [],
+      "seamsY": [],
+      "fit": 0,
+      "locked": []
+    },
+    "wall": {
+      "enabled": false,
+      "height": 50,
+      "depth": 110,
+      "points": [
+        {
+          "x": 0,
+          "z": 33,
+          "smooth": false,
+          "r": 0
+        },
+        {
+          "x": 56,
+          "z": 110,
+          "smooth": true,
+          "r": 90
+        },
+        {
+          "x": 408,
+          "z": 110,
+          "smooth": true,
+          "r": 90
+        },
+        {
+          "x": 464,
+          "z": 33,
+          "smooth": false,
+          "r": 0
+        }
+      ],
+      "curve": "kerf",
+      "corner": "tabs",
+      "led": {
+        "enabled": true,
+        "width": 10,
+        "ledge": 14,
+        "holeX": 30,
+        "holeD": 8
+      }
+    },
+    "enclosure": {
+      "enabled": false,
+      "depth": 100,
+      "setback": 6,
+      "top": true,
+      "bottom": "base",
+      "baseDepth": 220,
+      "tilt": 0,
+      "corners": [
+        {
+          "style": "round",
+          "r": 40
+        },
+        {
+          "style": "round",
+          "r": 40
+        },
+        {
+          "style": "hard",
+          "r": 0
+        },
+        {
+          "style": "hard",
+          "r": 0
+        }
+      ],
+      "curve": "kerf",
+      "back": "brace",
+      "braceH": 60
+    },
+    "items": [
+      {
+        "id": "g1",
+        "kind": "gauge",
+        "type": "compass",
+        "x": 12.7,
+        "y": 19.579,
+        "w": 82.55,
+        "h": 68.792,
+        "rot": 0,
+        "profile": null,
+        "options": {}
+      },
+      {
+        "id": "g2",
+        "kind": "gauge",
+        "type": "airspeed",
+        "x": 101.6,
+        "y": 12.7,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g3",
+        "kind": "gauge",
+        "type": "attitude",
+        "x": 190.5,
+        "y": 12.7,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g4",
+        "kind": "gauge",
+        "type": "altimeter",
+        "x": 279.4,
+        "y": 12.7,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g5",
+        "kind": "gauge",
+        "type": "clock",
+        "x": 379.412,
+        "y": 23.813,
+        "w": 60.325,
+        "h": 60.325,
+        "rot": 0,
+        "profile": "round-57",
+        "options": {}
+      },
+      {
+        "id": "g6",
+        "kind": "gauge",
+        "type": "suction",
+        "x": 23.813,
+        "y": 112.712,
+        "w": 60.325,
+        "h": 60.325,
+        "rot": 0,
+        "profile": "round-57",
+        "options": {}
+      },
+      {
+        "id": "g7",
+        "kind": "gauge",
+        "type": "turn-coordinator",
+        "x": 101.6,
+        "y": 101.6,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g8",
+        "kind": "gauge",
+        "type": "heading",
+        "x": 190.5,
+        "y": 101.6,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g9",
+        "kind": "gauge",
+        "type": "vertical-speed",
+        "x": 279.4,
+        "y": 101.6,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g10",
+        "kind": "gauge",
+        "type": "vor",
+        "x": 368.3,
+        "y": 101.6,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g11",
+        "kind": "gauge",
+        "type": "ammeter",
+        "x": 23.813,
+        "y": 201.612,
+        "w": 60.325,
+        "h": 60.325,
+        "rot": 0,
+        "profile": "round-57",
+        "options": {}
+      },
+      {
+        "id": "g12",
+        "kind": "gauge",
+        "type": "tachometer",
+        "x": 101.6,
+        "y": 190.5,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": "round-80",
+        "options": {}
+      },
+      {
+        "id": "g13",
+        "kind": "gauge",
+        "type": "oil",
+        "x": 201.612,
+        "y": 201.612,
+        "w": 60.325,
+        "h": 60.325,
+        "rot": 0,
+        "profile": "round-57",
+        "options": {}
+      },
+      {
+        "id": "g14",
+        "kind": "gauge",
+        "type": "fuel",
+        "x": 290.513,
+        "y": 201.612,
+        "w": 60.325,
+        "h": 60.325,
+        "rot": 0,
+        "profile": "round-57",
+        "options": {}
+      },
+      {
+        "id": "g15",
+        "kind": "gauge",
+        "type": "magnetos",
+        "x": 368.3,
+        "y": 190.5,
+        "w": 82.55,
+        "h": 82.55,
+        "rot": 0,
+        "profile": null,
+        "options": {}
+      },
+      {
+        "id": "g16",
+        "kind": "gauge",
+        "type": "switches",
+        "x": 148.648,
+        "y": 279.4,
+        "w": 166.255,
+        "h": 31.75,
+        "rot": 0,
+        "profile": null,
+        "options": {}
+      },
+      {
+        "id": "t1",
+        "kind": "text",
+        "x": 12.7,
+        "y": 316.738,
+        "w": 438.15,
+        "h": 7.112,
+        "rot": 0,
+        "text": "CLASSIC TRAINER",
+        "size": 4.318,
+        "align": "center",
+        "font": "sans-serif"
+      },
+      {
+        "id": "l1",
+        "kind": "line",
+        "x1": 193.675,
+        "y1": 325.882,
+        "x2": 269.875,
+        "y2": 325.882,
+        "width": 0.4
+      }
+    ],
+    "cockpit": {
+      "vehicleType": "aircraft/fixed-wing/light-single",
+      "fov": 60,
+      "pitch": -8,
+      "distance": 700,
+      "up": 0,
+      "back": 0
+    }
+  }
+}

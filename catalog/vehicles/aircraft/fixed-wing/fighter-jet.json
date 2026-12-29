@@ -1,0 +1,141 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/fixed-wing/fighter-jet",
+  "parent": "aircraft/fixed-wing",
+  "name": "Fighter jet",
+  "description": "A fast jet flown from a HOTAS: one or two throttles, speed brake, afterburner, retractable gear.",
+  "exclude": [
+    "flight.mixture",
+    "flight.prop",
+    "engine.magnetos",
+    "engine.carb-heat"
+  ],
+  "bindings": {
+    "keyboard": {
+      "flight.speedbrake": [
+        {
+          "control": "key:KeyB",
+          "value": -1.5
+        },
+        {
+          "control": "key:KeyV",
+          "value": 1.5
+        }
+      ],
+      "engine.afterburner": [
+        {
+          "control": "key:Tab"
+        }
+      ],
+      "flight.throttle-1": null,
+      "flight.throttle-2": null
+    },
+    "hotas-throttle": {
+      "flight.throttle": null,
+      "flight.throttle-1": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "flight.throttle-2": [
+        {
+          "control": "axis:right"
+        }
+      ],
+      "flight.speedbrake": [
+        {
+          "control": "axis:thumb-push",
+          "range": "upper"
+        }
+      ],
+      "engine.afterburner": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "flight.gear": [
+        {
+          "control": "button:12",
+          "value": "up",
+          "mode": "set"
+        },
+        {
+          "control": "button:13",
+          "value": "down",
+          "mode": "set"
+        }
+      ]
+    },
+    "hotas-stick": {
+      "flight.yaw": [
+        {
+          "control": "axis:twist"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "button:11",
+          "value": 0.25
+        },
+        {
+          "control": "button:13",
+          "value": -0.25
+        }
+      ],
+      "flight.trim-roll": [
+        {
+          "control": "button:12",
+          "value": 0.25
+        },
+        {
+          "control": "button:14",
+          "value": -0.25
+        }
+      ]
+    },
+    "gamepad": {
+      "flight.speedbrake": [
+        {
+          "control": "button:15",
+          "value": 1.5,
+          "mode": "rate"
+        },
+        {
+          "control": "button:14",
+          "value": -1.5,
+          "mode": "rate"
+        }
+      ],
+      "engine.afterburner": [
+        {
+          "control": "button:10"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "flight.throttle": null,
+      "flight.throttle-1": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "flight.throttle-2": [
+        {
+          "control": "axis:lever-2"
+        }
+      ],
+      "flight.speedbrake": [
+        {
+          "control": "axis:lever-3"
+        }
+      ]
+    }
+  },
+  "include": [
+    "flight.throttle-1",
+    "flight.throttle-2",
+    "flight.speedbrake",
+    "engine.afterburner"
+  ]
+}

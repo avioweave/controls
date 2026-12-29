@@ -1,0 +1,9 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "water/boat",
+  "parent": "water",
+  "name": "Boat",
+  "description": "A boat with a rudder.",
+  "bindings": {}
+}

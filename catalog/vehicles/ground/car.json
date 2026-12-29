@@ -1,0 +1,19 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "ground/car",
+  "parent": "ground",
+  "name": "Car",
+  "description": "A car or pickup.",
+  "sim": {
+    "kinds": [
+      "car"
+    ]
+  },
+  "cockpit": {
+    "designerPresets": [
+      "car"
+    ]
+  },
+  "bindings": {}
+}

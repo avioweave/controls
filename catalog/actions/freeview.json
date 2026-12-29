@@ -1,0 +1,37 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "freeview",
+  "label": "Free view",
+  "help": "Moving the free camera over the map.",
+  "actions": [
+    {
+      "id": "freeview.forward",
+      "type": "axis",
+      "label": "Move forward/back",
+      "help": "Forward = +1.",
+      "deadzone": 0.08
+    },
+    {
+      "id": "freeview.strafe",
+      "type": "axis",
+      "label": "Move right/left",
+      "help": "Right = +1.",
+      "deadzone": 0.08
+    },
+    {
+      "id": "freeview.turn",
+      "type": "axis",
+      "label": "Turn",
+      "help": "Right = +1.",
+      "deadzone": 0.08
+    },
+    {
+      "id": "freeview.zoom",
+      "type": "axis",
+      "label": "Zoom (height)",
+      "help": "+1 = closer.",
+      "deadzone": 0.08
+    }
+  ]
+}

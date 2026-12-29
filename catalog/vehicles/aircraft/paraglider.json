@@ -1,0 +1,43 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/paraglider",
+  "parent": "aircraft",
+  "name": "Paraglider",
+  "description": "Brake toggles steer and slow the wing.",
+  "exclude": [
+    "flight.flaps",
+    "flight.gear",
+    "flight.throttle",
+    "flight.mixture",
+    "flight.prop",
+    "engine.magnetos"
+  ],
+  "cockpit": {
+    "designerPresets": [
+      "paraglider"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "flight.brake-left": [
+        {
+          "control": "key:KeyA",
+          "value": 1,
+          "mode": "push"
+        }
+      ],
+      "flight.brake-right": [
+        {
+          "control": "key:KeyD",
+          "value": 1,
+          "mode": "push"
+        }
+      ],
+      "flight.roll": null
+    },
+    "rudder-pedals": {
+      "flight.yaw": null
+    }
+  }
+}

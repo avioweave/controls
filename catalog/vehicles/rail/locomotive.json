@@ -1,0 +1,9 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "rail/locomotive",
+  "parent": "rail",
+  "name": "Locomotive",
+  "description": "A locomotive cab.",
+  "bindings": {}
+}

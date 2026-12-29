@@ -1,0 +1,50 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "engine",
+  "label": "Engine and fuel",
+  "help": "Starting the engine and engine switches.",
+  "actions": [
+    {
+      "id": "engine.magnetos",
+      "type": "switch",
+      "label": "Magnetos / ignition key",
+      "help": "Start springs back to both.",
+      "positions": [
+        "off",
+        "right",
+        "left",
+        "both",
+        "start"
+      ],
+      "initial": "off"
+    },
+    {
+      "id": "engine.start",
+      "type": "momentary",
+      "label": "Engine start",
+      "help": "Starter (for vehicles without a key)."
+    },
+    {
+      "id": "engine.fuel-pump",
+      "type": "toggle",
+      "label": "Fuel pump"
+    },
+    {
+      "id": "engine.carb-heat",
+      "type": "toggle",
+      "label": "Carburetor heat"
+    },
+    {
+      "id": "engine.ignition",
+      "type": "toggle",
+      "label": "Ignition (car, locomotive)"
+    },
+    {
+      "id": "engine.afterburner",
+      "type": "button",
+      "label": "Afterburner",
+      "help": "While held (or bind to a throttle detent)."
+    }
+  ]
+}

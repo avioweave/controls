@@ -1,0 +1,667 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft",
+  "parent": "base",
+  "name": "Aircraft",
+  "description": "Anything that flies: stick or yoke, rudder, throttle.",
+  "domains": [
+    "flight",
+    "engine",
+    "systems"
+  ],
+  "exclude": [
+    "flight.throttle-1",
+    "flight.throttle-2",
+    "flight.throttle-3",
+    "flight.throttle-4",
+    "flight.speedbrake",
+    "flight.reverse-thrust",
+    "engine.ignition",
+    "engine.afterburner"
+  ],
+  "bindings": {
+    "keyboard": {
+      "flight.pitch": [
+        {
+          "control": "key:KeyW",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": -1
+        },
+        {
+          "control": "key:KeyS",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": 1
+        }
+      ],
+      "flight.roll": [
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
+        },
+        {
+          "control": "key:KeyD",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        }
+      ],
+      "flight.yaw": [
+        {
+          "control": "key:KeyQ",
+          "value": -1
+        },
+        {
+          "control": "key:KeyE",
+          "value": 1
+        }
+      ],
+      "flight.throttle": [
+        {
+          "control": "key:ControlLeft",
+          "value": -0.6
+        },
+        {
+          "control": "key:ControlRight",
+          "value": -0.6
+        },
+        {
+          "control": "key:KeyF",
+          "value": -0.6
+        },
+        {
+          "control": "key:ShiftLeft",
+          "value": 0.6
+        },
+        {
+          "control": "key:ShiftRight",
+          "value": 0.6
+        },
+        {
+          "control": "key:KeyR",
+          "value": 0.6
+        }
+      ],
+      "flight.brakes": [
+        {
+          "control": "key:Space"
+        }
+      ],
+      "flight.parking-brake": [
+        {
+          "control": "key:Period"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "key:Home",
+          "value": -0.25
+        },
+        {
+          "control": "key:End",
+          "value": 0.25
+        }
+      ],
+      "flight.autopilot": [
+        {
+          "control": "key:KeyA",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    },
+    "gamepad": {
+      "flight.pitch": [
+        {
+          "control": "axis:1"
+        }
+      ],
+      "flight.roll": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "flight.yaw": [
+        {
+          "control": "button:4",
+          "value": -1
+        },
+        {
+          "control": "button:5",
+          "value": 1
+        }
+      ],
+      "flight.throttle": [
+        {
+          "control": "button:7",
+          "value": 0.6,
+          "mode": "rate"
+        },
+        {
+          "control": "button:6",
+          "value": -0.6,
+          "mode": "rate"
+        }
+      ],
+      "flight.brakes": [
+        {
+          "control": "button:0"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "button:13",
+          "value": 0.25
+        },
+        {
+          "control": "button:12",
+          "value": -0.25
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "button:1",
+          "mode": "next"
+        },
+        {
+          "control": "button:2",
+          "mode": "prev"
+        }
+      ]
+    },
+    "yoke": {
+      "flight.pitch": [
+        {
+          "control": "axis:pitch"
+        }
+      ],
+      "flight.roll": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "camera.look": [
+        {
+          "control": "hat:0"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "button:6",
+          "value": 0.25
+        },
+        {
+          "control": "button:5",
+          "value": -0.25
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "button:7",
+          "mode": "next"
+        },
+        {
+          "control": "button:8",
+          "mode": "prev"
+        }
+      ],
+      "comms.ptt": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "flight.autopilot-disconnect": [
+        {
+          "control": "button:4"
+        }
+      ],
+      "camera.toggle-view": [
+        {
+          "control": "button:2"
+        }
+      ],
+      "camera.recenter": [
+        {
+          "control": "button:3"
+        }
+      ],
+      "electrical.alternator": [
+        {
+          "control": "switch:ALT",
+          "mode": "follow"
+        }
+      ],
+      "electrical.battery": [
+        {
+          "control": "switch:BAT",
+          "mode": "follow"
+        }
+      ],
+      "electrical.avionics-1": [
+        {
+          "control": "switch:BUS1",
+          "mode": "follow"
+        }
+      ],
+      "electrical.avionics-2": [
+        {
+          "control": "switch:BUS2",
+          "mode": "follow"
+        }
+      ],
+      "lights.beacon": [
+        {
+          "control": "switch:BCN",
+          "mode": "follow"
+        }
+      ],
+      "lights.landing": [
+        {
+          "control": "switch:LAND",
+          "mode": "follow"
+        }
+      ],
+      "lights.taxi": [
+        {
+          "control": "switch:TAXI",
+          "mode": "follow"
+        }
+      ],
+      "lights.nav": [
+        {
+          "control": "switch:NAV",
+          "mode": "follow"
+        }
+      ],
+      "lights.strobe": [
+        {
+          "control": "switch:STROBE",
+          "mode": "follow"
+        }
+      ],
+      "engine.magnetos": [
+        {
+          "control": "select:magneto",
+          "mode": "map",
+          "positions": {
+            "OFF": "off",
+            "R": "right",
+            "L": "left",
+            "BOTH": "both",
+            "START": "start"
+          }
+        }
+      ]
+    },
+    "rudder-pedals": {
+      "flight.yaw": [
+        {
+          "control": "axis:rudder"
+        }
+      ],
+      "flight.brake-left": [
+        {
+          "control": "axis:left-brake"
+        }
+      ],
+      "flight.brake-right": [
+        {
+          "control": "axis:right-brake"
+        }
+      ]
+    },
+    "hotas-stick": {
+      "flight.pitch": [
+        {
+          "control": "axis:pitch"
+        }
+      ],
+      "flight.roll": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "flight.yaw": [
+        {
+          "control": "axis:twist"
+        }
+      ],
+      "camera.look": [
+        {
+          "control": "hat:0"
+        }
+      ],
+      "comms.ptt": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "flight.autopilot-disconnect": [
+        {
+          "control": "button:6"
+        }
+      ],
+      "camera.look-x": [
+        {
+          "control": "axis:thumb-x"
+        }
+      ],
+      "camera.look-y": [
+        {
+          "control": "axis:thumb-y",
+          "invert": true
+        }
+      ],
+      "camera.recenter": [
+        {
+          "control": "button:4"
+        }
+      ],
+      "flight.brakes": [
+        {
+          "control": "button:3"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "flight.throttle": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "axis:dial-f",
+          "mode": "direct",
+          "range": "full"
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "button:24",
+          "mode": "prev"
+        },
+        {
+          "control": "button:26",
+          "mode": "next"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "flight.throttle": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "encoder:trim",
+          "value": 0.02
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "button:FLAPS_DOWN",
+          "mode": "next"
+        },
+        {
+          "control": "button:FLAPS_UP",
+          "mode": "prev"
+        }
+      ],
+      "flight.gear": [
+        {
+          "control": "select:gear",
+          "mode": "map",
+          "positions": {
+            "up": "up",
+            "down": "down"
+          }
+        }
+      ],
+      "flight.autopilot": [
+        {
+          "control": "button:AUTOPILOT"
+        }
+      ],
+      "electrical.battery": [
+        {
+          "control": "switch:1",
+          "mode": "follow"
+        }
+      ],
+      "engine.fuel-pump": [
+        {
+          "control": "switch:2",
+          "mode": "follow"
+        }
+      ],
+      "lights.beacon": [
+        {
+          "control": "switch:3",
+          "mode": "follow"
+        }
+      ],
+      "systems.de-ice": [
+        {
+          "control": "switch:4",
+          "mode": "follow"
+        }
+      ],
+      "flight.parking-brake": [
+        {
+          "control": "switch:5",
+          "mode": "follow"
+        }
+      ],
+      "common.doors": [
+        {
+          "control": "switch:6",
+          "mode": "follow"
+        }
+      ],
+      "systems.light-test": [
+        {
+          "control": "switch:7",
+          "mode": "press"
+        }
+      ]
+    },
+    "power-levers": {
+      "flight.throttle": [
+        {
+          "control": "axis:throttle"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "axis:trim",
+          "range": "full"
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "button:flaps-down",
+          "mode": "next"
+        },
+        {
+          "control": "button:flaps-up",
+          "mode": "prev"
+        }
+      ]
+    },
+    "knob": {
+      "flight.trim-pitch": [
+        {
+          "control": "encoder:inner",
+          "value": 0.02
+        }
+      ],
+      "camera.zoom": [
+        {
+          "control": "encoder:outer",
+          "value": 1
+        }
+      ],
+      "camera.recenter": [
+        {
+          "control": "button:push"
+        }
+      ]
+    },
+    "switch-panel": {
+      "electrical.battery": [
+        {
+          "control": "switch:BAT",
+          "mode": "follow"
+        }
+      ],
+      "electrical.alternator": [
+        {
+          "control": "switch:ALT",
+          "mode": "follow"
+        }
+      ],
+      "electrical.avionics-1": [
+        {
+          "control": "switch:AVIONICS",
+          "mode": "follow",
+          "share": true
+        }
+      ],
+      "electrical.avionics-2": [
+        {
+          "control": "switch:AVIONICS",
+          "mode": "follow",
+          "share": true
+        }
+      ],
+      "engine.fuel-pump": [
+        {
+          "control": "switch:FUEL",
+          "mode": "follow"
+        }
+      ],
+      "systems.de-ice": [
+        {
+          "control": "switch:DE_ICE",
+          "mode": "follow"
+        }
+      ],
+      "systems.pitot-heat": [
+        {
+          "control": "switch:PITOT",
+          "mode": "follow"
+        }
+      ],
+      "systems.cowl-flaps": [
+        {
+          "control": "switch:COWL",
+          "mode": "follow"
+        }
+      ],
+      "lights.panel": [
+        {
+          "control": "switch:PANEL",
+          "mode": "follow"
+        }
+      ],
+      "lights.beacon": [
+        {
+          "control": "switch:BEACON",
+          "mode": "follow"
+        }
+      ],
+      "lights.nav": [
+        {
+          "control": "switch:NAV",
+          "mode": "follow"
+        }
+      ],
+      "lights.strobe": [
+        {
+          "control": "switch:STROBE",
+          "mode": "follow"
+        }
+      ],
+      "lights.taxi": [
+        {
+          "control": "switch:TAXI",
+          "mode": "follow"
+        }
+      ],
+      "lights.landing": [
+        {
+          "control": "switch:LANDING",
+          "mode": "follow"
+        }
+      ],
+      "engine.magnetos": [
+        {
+          "control": "select:magneto",
+          "mode": "map",
+          "positions": {
+            "OFF": "off",
+            "R": "right",
+            "L": "left",
+            "BOTH": "both",
+            "START": "start"
+          }
+        }
+      ],
+      "flight.gear": [
+        {
+          "control": "select:gear",
+          "mode": "map",
+          "positions": {
+            "up": "up",
+            "down": "down"
+          }
+        }
+      ]
+    },
+    "multi-panel": {
+      "flight.autopilot": [
+        {
+          "control": "button:AP"
+        }
+      ],
+      "flight.trim-pitch": [
+        {
+          "control": "encoder:trim",
+          "value": 0.02
+        }
+      ],
+      "flight.flaps": [
+        {
+          "control": "select:flaps",
+          "mode": "map",
+          "positions": {
+            "up": "prev",
+            "down": "next"
+          }
+        }
+      ]
+    },
+    "radio-panel": {
+      "comms.swap-frequency": [
+        {
+          "control": "button:top-swap"
+        }
+      ]
+    }
+  }
+}

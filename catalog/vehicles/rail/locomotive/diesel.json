@@ -1,0 +1,19 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "rail/locomotive/diesel",
+  "parent": "rail/locomotive",
+  "name": "Diesel locomotive",
+  "description": "A road-switcher diesel: eight notches, dynamic brake later.",
+  "sim": {
+    "kinds": [
+      "train"
+    ]
+  },
+  "cockpit": {
+    "designerPresets": [
+      "diesel-locomotive"
+    ]
+  },
+  "bindings": {}
+}

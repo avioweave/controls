@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="brand/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<title>AvioWeave Controls</title>
+<meta name="description" content="Set up every USB flight device, game controller and the keyboard for AvioWeave sims: bindings per vehicle type, calibration, import and export.">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<header class="top">
+  <h1><a href="https://avioweave.github.io/" title="AvioWeave: all the libraries" class="home"><img src="brand/avioweave-icon-rounded.svg" alt="AvioWeave home" width="22" height="22"></a>AvioWeave Controls</h1>
+  <label class="vehicle">Vehicle <select id="vehicle" aria-label="Vehicle type"></select></label>
+  <span id="status" title=""></span>
+  <span id="saved" class="saved" title="Changes save in this browser by themselves">Not saved yet</span>
+</header>
+<div id="mockBanner" class="banner" hidden>Pretend devices are on (<code>?mock=1</code>): the device choosers hand out made-up devices and nothing touches real hardware. <a href="./">Turn them off</a>.</div>
+<div id="captureBanner" class="banner capture" hidden role="status"></div>
+<main class="layout">
+  <aside class="devices" aria-label="Devices">
+    <div class="pane-head"><h2>Devices</h2>
+      <div class="addwrap"><button id="addDevice" type="button" class="primary" aria-haspopup="true" aria-expanded="false">Add device</button>
+        <div id="addMenu" class="menu" hidden role="menu"></div></div>
+    </div>
+    <p class="muted small" id="deviceHint">Keyboard and mouse are always here. Game controllers appear after you press one of their buttons. USB flight hardware needs one pick in Chrome's window (Add device).</p>
+    <ul id="deviceList" class="device-list"></ul>
+  </aside>
+  <section class="work">
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="bindings" aria-selected="true">Bindings</button>
+      <button role="tab" data-tab="conflicts">Conflicts <span id="conflictCount" class="pill">0</span></button>
+      <button role="tab" data-tab="monitor">Live</button>
+      <button role="tab" data-tab="cockpit">Cockpit</button>
+      <button role="tab" data-tab="files">Import / export</button>
+      <button role="tab" data-tab="help">Help</button>
+    </nav>
+    <section class="tab" id="tab-bindings" role="tabpanel">
+      <div class="row filters">
+        <label>Device <select id="deviceFilter"></select></label>
+        <label>Save changes for <select id="level"></select></label>
+        <label class="find">Find <input id="find" type="search" placeholder="pitch, flaps, horn..."></label>
+        <label class="chk"><input id="onlyBound" type="checkbox"> Only bound</label>
+      </div>
+      <div id="bindingTable"></div>
+    </section>
+    <section class="tab" id="tab-conflicts" role="tabpanel" hidden><div id="conflictList"></div></section>
+    <section class="tab" id="tab-monitor" role="tabpanel" hidden>
+      <div class="cols2"><div><h3>Devices</h3><div id="monitorDevices"></div></div><div><h3>What the sim gets <small>(this vehicle)</small></h3><div id="monitorActions"></div></div></div>
+    </section>
+    <section class="tab" id="tab-cockpit" role="tabpanel" hidden><div id="cockpitView"></div></section>
+    <section class="tab" id="tab-files" role="tabpanel" hidden><div id="filesView"></div></section>
+    <section class="tab" id="tab-help" role="tabpanel" hidden>
+      <div class="help">
+        <h3>How it works</h3>
+        <ul>
+          <li><b>Pick the vehicle</b> at the top. Every vehicle type starts with bindings that make sense for whatever is plugged in, and inherits from its parent (a light single gets everything "Aircraft" has).</li>
+          <li><b>Bind</b>: press Bind on an action, then press a key or button, or move an axis, on any device. For a stick or lever, move it toward the direction the action names (+). Keys on an axis ask for the other direction next.</li>
+          <li><b>Save changes for</b> chooses how far a change reaches: only this vehicle type, a parent (all fixed-wing airplanes), or every vehicle.</li>
+          <li><b>Reset</b> puts an action, a vehicle type or a device back to the defaults.</li>
+          <li><b>Calibrate</b> (on a device) measures an axis's rest and ends and sets its dead zone and curve.</li>
+          <li><b>Import / export</b>: everything, one vehicle type, or one controller, as a file, a copied text, a folder (a USB stick), or a share link.</li>
+          <li>Everything saves in this browser by itself. The AvioWeave Sim on this site reads the same settings.</li>
+        </ul>
+        <p class="muted">Source and documentation: <a href="https://github.com/avioweave/controls">github.com/avioweave/controls</a>. Device support comes from the AvioWeave device libraries; Chrome or Edge on a computer is needed for USB hardware (Firefox and Safari get keyboard, mouse and game controllers).</p>
+      </div>
+    </section>
+  </section>
+</main>
+<dialog id="calDialog" class="cal"></dialog>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

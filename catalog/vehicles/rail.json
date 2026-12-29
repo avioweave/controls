@@ -1,0 +1,280 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "rail",
+  "parent": "base",
+  "name": "Rail vehicle",
+  "description": "Trains: throttle notches, train and locomotive brakes, reverser, horn, bell.",
+  "domains": [
+    "rail"
+  ],
+  "exclude": [
+    "rail.regulator",
+    "rail.cutoff"
+  ],
+  "bindings": {
+    "keyboard": {
+      "rail.throttle": [
+        {
+          "control": "key:KeyW",
+          "mode": "next"
+        },
+        {
+          "control": "key:ArrowUp",
+          "mode": "next"
+        },
+        {
+          "control": "key:KeyS",
+          "mode": "prev"
+        },
+        {
+          "control": "key:ArrowDown",
+          "mode": "prev"
+        }
+      ],
+      "rail.automatic-brake": [
+        {
+          "control": "key:Semicolon",
+          "value": -0.5
+        },
+        {
+          "control": "key:Quote",
+          "value": 0.5
+        }
+      ],
+      "rail.independent-brake": [
+        {
+          "control": "key:BracketLeft",
+          "value": -0.6
+        },
+        {
+          "control": "key:BracketRight",
+          "value": 0.6
+        }
+      ],
+      "rail.emergency-brake": [
+        {
+          "control": "key:Space"
+        },
+        {
+          "control": "key:Backspace"
+        }
+      ],
+      "rail.reverser": [
+        {
+          "control": "key:KeyX",
+          "mode": "next",
+          "wrap": true
+        }
+      ],
+      "rail.horn": [
+        {
+          "control": "key:KeyV"
+        }
+      ],
+      "rail.bell": [
+        {
+          "control": "key:KeyB"
+        }
+      ],
+      "rail.sander": [
+        {
+          "control": "key:KeyX",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "rail.switch-select": [
+        {
+          "control": "key:KeyE",
+          "value": 1
+        },
+        {
+          "control": "key:KeyQ",
+          "value": -1
+        }
+      ],
+      "rail.switch-throw": [
+        {
+          "control": "key:KeyF"
+        }
+      ],
+      "rail.headlight": [
+        {
+          "control": "key:KeyL",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    },
+    "gamepad": {
+      "rail.throttle": [
+        {
+          "control": "button:12",
+          "mode": "next"
+        },
+        {
+          "control": "button:13",
+          "mode": "prev"
+        }
+      ],
+      "rail.automatic-brake": [
+        {
+          "control": "button:6",
+          "value": 0.5,
+          "mode": "rate"
+        },
+        {
+          "control": "button:4",
+          "value": -0.5,
+          "mode": "rate"
+        }
+      ],
+      "rail.independent-brake": [
+        {
+          "control": "button:7",
+          "value": 0.6,
+          "mode": "rate"
+        },
+        {
+          "control": "button:5",
+          "value": -0.6,
+          "mode": "rate"
+        }
+      ],
+      "rail.horn": [
+        {
+          "control": "button:0"
+        }
+      ],
+      "rail.emergency-brake": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "rail.reverser": [
+        {
+          "control": "button:2",
+          "mode": "next",
+          "wrap": true
+        }
+      ],
+      "rail.switch-select": [
+        {
+          "control": "button:15",
+          "value": 1
+        },
+        {
+          "control": "button:14",
+          "value": -1
+        }
+      ],
+      "rail.switch-throw": [
+        {
+          "control": "button:10"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "rail.throttle": [
+        {
+          "control": "axis:lever-1",
+          "mode": "zones"
+        }
+      ],
+      "rail.automatic-brake": [
+        {
+          "control": "axis:lever-2"
+        }
+      ],
+      "rail.independent-brake": [
+        {
+          "control": "axis:lever-3"
+        }
+      ],
+      "rail.horn": [
+        {
+          "control": "button:LEVER1_A"
+        }
+      ],
+      "rail.bell": [
+        {
+          "control": "switch:1",
+          "mode": "follow"
+        }
+      ],
+      "rail.headlight": [
+        {
+          "control": "switch:3",
+          "mode": "follow"
+        }
+      ],
+      "rail.reverser": [
+        {
+          "control": "select:gear",
+          "mode": "map",
+          "positions": {
+            "up": "reverse",
+            "down": "forward"
+          }
+        }
+      ],
+      "rail.switch-select": [
+        {
+          "control": "encoder:knob",
+          "value": 1
+        }
+      ]
+    },
+    "power-levers": {
+      "rail.throttle": [
+        {
+          "control": "axis:throttle",
+          "mode": "zones"
+        }
+      ],
+      "rail.automatic-brake": [
+        {
+          "control": "axis:prop"
+        }
+      ],
+      "rail.independent-brake": [
+        {
+          "control": "axis:mixture"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "rail.throttle": [
+        {
+          "control": "axis:left",
+          "mode": "zones"
+        }
+      ],
+      "rail.automatic-brake": [
+        {
+          "control": "axis:right"
+        }
+      ],
+      "rail.horn": [
+        {
+          "control": "button:1"
+        }
+      ]
+    },
+    "yoke": {
+      "rail.horn": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "rail.bell": [
+        {
+          "control": "button:4"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "ground/truck",
+  "parent": "ground",
+  "name": "Truck",
+  "description": "A truck, optionally towing a trailer or RV.",
+  "cockpit": {
+    "designerPresets": [
+      "truck-rv"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "ground.horn": [
+        {
+          "control": "key:KeyB",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        },
+        {
+          "control": "key:KeyH",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    }
+  }
+}

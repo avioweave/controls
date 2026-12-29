@@ -1,0 +1,128 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "free-view",
+  "parent": "base",
+  "name": "Free view (map camera)",
+  "description": "Flying the camera over the map, no vehicle.",
+  "domains": [
+    "freeview"
+  ],
+  "sim": {
+    "modes": [
+      "free"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "freeview.forward": [
+        {
+          "control": "key:KeyS",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": -1
+        },
+        {
+          "control": "key:KeyW",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": 1
+        }
+      ],
+      "freeview.strafe": [
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
+        },
+        {
+          "control": "key:KeyD",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        }
+      ],
+      "freeview.turn": [
+        {
+          "control": "key:KeyQ",
+          "value": -1
+        },
+        {
+          "control": "key:KeyE",
+          "value": 1
+        }
+      ],
+      "freeview.zoom": [
+        {
+          "control": "key:KeyF",
+          "value": -1
+        },
+        {
+          "control": "key:Minus",
+          "value": -1
+        },
+        {
+          "control": "key:NumpadSubtract",
+          "value": -1
+        },
+        {
+          "control": "key:KeyR",
+          "value": 1
+        },
+        {
+          "control": "key:Equal",
+          "value": 1
+        },
+        {
+          "control": "key:NumpadAdd",
+          "value": 1
+        }
+      ],
+      "camera.zoom": null
+    },
+    "gamepad": {
+      "freeview.forward": [
+        {
+          "control": "axis:1",
+          "invert": true
+        }
+      ],
+      "freeview.strafe": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "freeview.turn": [
+        {
+          "control": "button:4",
+          "value": -1
+        },
+        {
+          "control": "button:5",
+          "value": 1
+        }
+      ],
+      "freeview.zoom": [
+        {
+          "control": "button:7",
+          "value": 1,
+          "mode": "push"
+        },
+        {
+          "control": "button:6",
+          "value": -1,
+          "mode": "push"
+        }
+      ]
+    }
+  }
+}

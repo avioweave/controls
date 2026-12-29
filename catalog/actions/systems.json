@@ -1,0 +1,84 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "systems",
+  "label": "Electrical and lights",
+  "help": "Switches on the panel.",
+  "actions": [
+    {
+      "id": "electrical.battery",
+      "type": "toggle",
+      "label": "Battery master"
+    },
+    {
+      "id": "electrical.alternator",
+      "type": "toggle",
+      "label": "Alternator"
+    },
+    {
+      "id": "electrical.avionics-1",
+      "type": "toggle",
+      "label": "Avionics bus 1"
+    },
+    {
+      "id": "electrical.avionics-2",
+      "type": "toggle",
+      "label": "Avionics bus 2"
+    },
+    {
+      "id": "lights.nav",
+      "type": "toggle",
+      "label": "Navigation lights"
+    },
+    {
+      "id": "lights.beacon",
+      "type": "toggle",
+      "label": "Beacon"
+    },
+    {
+      "id": "lights.strobe",
+      "type": "toggle",
+      "label": "Strobe lights"
+    },
+    {
+      "id": "lights.taxi",
+      "type": "toggle",
+      "label": "Taxi light"
+    },
+    {
+      "id": "lights.landing",
+      "type": "toggle",
+      "label": "Landing light"
+    },
+    {
+      "id": "lights.panel",
+      "type": "toggle",
+      "label": "Panel lights"
+    },
+    {
+      "id": "lights.cabin",
+      "type": "toggle",
+      "label": "Cabin lights"
+    },
+    {
+      "id": "systems.pitot-heat",
+      "type": "toggle",
+      "label": "Pitot heat"
+    },
+    {
+      "id": "systems.de-ice",
+      "type": "toggle",
+      "label": "De-ice / anti-ice"
+    },
+    {
+      "id": "systems.cowl-flaps",
+      "type": "toggle",
+      "label": "Cowl flaps"
+    },
+    {
+      "id": "systems.light-test",
+      "type": "momentary",
+      "label": "Annunciator light test"
+    }
+  ]
+}

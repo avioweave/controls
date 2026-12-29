@@ -1,0 +1,289 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "space/spaceship",
+  "parent": "space",
+  "name": "Spaceship",
+  "description": "A small ship: rotate with the stick, translate with the thumb stick and keys.",
+  "bindings": {
+    "keyboard": {
+      "space.rotate-pitch": [
+        {
+          "control": "key:KeyW",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": -1
+        },
+        {
+          "control": "key:KeyS",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": 1
+        }
+      ],
+      "space.rotate-roll": [
+        {
+          "control": "key:KeyQ",
+          "value": -1
+        },
+        {
+          "control": "key:KeyE",
+          "value": 1
+        }
+      ],
+      "space.rotate-yaw": [
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        }
+      ],
+      "space.translate-x": [
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:KeyD",
+          "value": 1
+        }
+      ],
+      "space.translate-y": [
+        {
+          "control": "key:KeyF",
+          "value": -1
+        },
+        {
+          "control": "key:KeyR",
+          "value": 1
+        }
+      ],
+      "space.translate-z": [
+        {
+          "control": "key:ControlLeft",
+          "value": -1
+        },
+        {
+          "control": "key:ShiftLeft",
+          "value": 1
+        }
+      ],
+      "space.throttle": [
+        {
+          "control": "key:Minus",
+          "value": -0.5
+        },
+        {
+          "control": "key:Equal",
+          "value": 0.5
+        }
+      ],
+      "space.boost": [
+        {
+          "control": "key:Tab"
+        }
+      ],
+      "space.flight-assist": [
+        {
+          "control": "key:KeyZ",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "space.landing-gear": [
+        {
+          "control": "key:KeyG"
+        }
+      ],
+      "space.dock": [
+        {
+          "control": "key:KeyK",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "camera.zoom": null
+    },
+    "gamepad": {
+      "space.rotate-pitch": [
+        {
+          "control": "axis:1"
+        }
+      ],
+      "space.rotate-roll": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "space.translate-x": [
+        {
+          "control": "axis:2"
+        }
+      ],
+      "space.translate-y": [
+        {
+          "control": "axis:3",
+          "invert": true
+        }
+      ],
+      "space.rotate-yaw": [
+        {
+          "control": "button:4",
+          "value": -1
+        },
+        {
+          "control": "button:5",
+          "value": 1
+        }
+      ],
+      "space.translate-z": [
+        {
+          "control": "button:7",
+          "value": 1,
+          "mode": "push"
+        },
+        {
+          "control": "button:6",
+          "value": -1,
+          "mode": "push"
+        }
+      ],
+      "space.boost": [
+        {
+          "control": "button:0"
+        }
+      ],
+      "space.flight-assist": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "space.landing-gear": [
+        {
+          "control": "button:2"
+        }
+      ],
+      "camera.look-x": null,
+      "camera.look-y": null
+    },
+    "hotas-stick": {
+      "space.rotate-pitch": [
+        {
+          "control": "axis:pitch"
+        }
+      ],
+      "space.rotate-roll": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "space.rotate-yaw": [
+        {
+          "control": "axis:twist"
+        }
+      ],
+      "space.translate-x": [
+        {
+          "control": "axis:thumb-x"
+        }
+      ],
+      "space.translate-y": [
+        {
+          "control": "axis:thumb-y",
+          "invert": true
+        }
+      ],
+      "space.boost": [
+        {
+          "control": "button:1"
+        }
+      ],
+      "camera.look": [
+        {
+          "control": "hat:0"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "space.throttle": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "space.translate-z": [
+        {
+          "control": "axis:thumb-push",
+          "range": "full"
+        }
+      ],
+      "space.flight-assist": [
+        {
+          "control": "button:6",
+          "mode": "toggle"
+        }
+      ],
+      "space.landing-gear": [
+        {
+          "control": "button:12",
+          "mode": "toggle"
+        }
+      ]
+    },
+    "yoke": {
+      "space.rotate-pitch": [
+        {
+          "control": "axis:pitch"
+        }
+      ],
+      "space.rotate-roll": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "camera.look": [
+        {
+          "control": "hat:0"
+        }
+      ]
+    },
+    "rudder-pedals": {
+      "space.rotate-yaw": [
+        {
+          "control": "axis:rudder"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "space.throttle": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "space.translate-z": [
+        {
+          "control": "axis:lever-2",
+          "range": "full"
+        }
+      ],
+      "space.landing-gear": [
+        {
+          "control": "select:gear",
+          "mode": "map",
+          "positions": {
+            "up": false,
+            "down": true
+          }
+        }
+      ]
+    }
+  }
+}

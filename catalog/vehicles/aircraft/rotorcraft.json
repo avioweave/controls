@@ -1,0 +1,98 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/rotorcraft",
+  "parent": "aircraft",
+  "name": "Rotorcraft",
+  "description": "Helicopters and other rotor-lift aircraft: cyclic, collective, pedals.",
+  "domains": [
+    "rotor"
+  ],
+  "exclude": [
+    "flight.flaps",
+    "flight.gear",
+    "flight.mixture",
+    "flight.prop",
+    "flight.throttle"
+  ],
+  "bindings": {
+    "keyboard": {
+      "rotor.collective": [
+        {
+          "control": "key:ControlLeft",
+          "value": -0.4
+        },
+        {
+          "control": "key:ControlRight",
+          "value": -0.4
+        },
+        {
+          "control": "key:KeyF",
+          "value": -0.4
+        },
+        {
+          "control": "key:ShiftLeft",
+          "value": 0.4
+        },
+        {
+          "control": "key:ShiftRight",
+          "value": 0.4
+        },
+        {
+          "control": "key:KeyR",
+          "value": 0.4
+        }
+      ]
+    },
+    "gamepad": {
+      "rotor.collective": [
+        {
+          "control": "button:7",
+          "value": 0.4,
+          "mode": "rate"
+        },
+        {
+          "control": "button:6",
+          "value": -0.4,
+          "mode": "rate"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "rotor.collective": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "rotor.throttle": [
+        {
+          "control": "axis:lever-2"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "rotor.collective": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "rotor.throttle": [
+        {
+          "control": "axis:right"
+        }
+      ]
+    },
+    "power-levers": {
+      "rotor.collective": [
+        {
+          "control": "axis:throttle"
+        }
+      ],
+      "rotor.throttle": [
+        {
+          "control": "axis:prop"
+        }
+      ]
+    }
+  }
+}

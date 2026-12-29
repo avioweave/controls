@@ -1,0 +1,92 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/rotorcraft/quadcopter",
+  "parent": "aircraft/rotorcraft",
+  "name": "Quadcopter drone",
+  "description": "A drone flown \"mode 2\": left stick = power and yaw, right stick = pitch and roll.",
+  "exclude": [
+    "engine.magnetos",
+    "engine.carb-heat",
+    "rotor.collective",
+    "flight.brakes",
+    "flight.brake-left",
+    "flight.brake-right",
+    "flight.parking-brake"
+  ],
+  "cockpit": {
+    "designerPresets": [
+      "quadcopter"
+    ]
+  },
+  "bindings": {
+    "gamepad": {
+      "rotor.throttle": [
+        {
+          "control": "axis:1",
+          "value": 0.8,
+          "invert": true,
+          "mode": "rate"
+        }
+      ],
+      "flight.yaw": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "flight.pitch": [
+        {
+          "control": "axis:3"
+        }
+      ],
+      "flight.roll": [
+        {
+          "control": "axis:2"
+        }
+      ],
+      "camera.look-x": null,
+      "camera.look-y": null,
+      "rotor.hover-hold": [
+        {
+          "control": "button:0"
+        }
+      ]
+    },
+    "keyboard": {
+      "rotor.throttle": [
+        {
+          "control": "key:ControlLeft",
+          "value": -0.5
+        },
+        {
+          "control": "key:ControlRight",
+          "value": -0.5
+        },
+        {
+          "control": "key:KeyF",
+          "value": -0.5
+        },
+        {
+          "control": "key:ShiftLeft",
+          "value": 0.5
+        },
+        {
+          "control": "key:ShiftRight",
+          "value": 0.5
+        },
+        {
+          "control": "key:KeyR",
+          "value": 0.5
+        }
+      ],
+      "rotor.hover-hold": [
+        {
+          "control": "key:KeyH",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    }
+  }
+}

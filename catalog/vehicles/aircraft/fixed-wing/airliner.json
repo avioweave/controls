@@ -1,0 +1,84 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/fixed-wing/airliner",
+  "parent": "aircraft/fixed-wing",
+  "name": "Airliner",
+  "description": "A twin-engine jet airliner: two throttles with reversers, spoilers, autopilot, retractable gear.",
+  "exclude": [
+    "flight.mixture",
+    "flight.prop",
+    "engine.magnetos",
+    "engine.carb-heat"
+  ],
+  "bindings": {
+    "keyboard": {
+      "flight.speedbrake": [
+        {
+          "control": "key:KeyB",
+          "value": -1.0
+        },
+        {
+          "control": "key:KeyV",
+          "value": 1.0
+        }
+      ],
+      "flight.reverse-thrust": [
+        {
+          "control": "key:F2"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "flight.throttle": null,
+      "flight.throttle-1": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "flight.throttle-2": [
+        {
+          "control": "axis:lever-2"
+        }
+      ],
+      "flight.speedbrake": [
+        {
+          "control": "axis:lever-3"
+        }
+      ],
+      "flight.reverse-thrust": [
+        {
+          "control": "button:LEVER1_A"
+        },
+        {
+          "control": "button:LEVER2_A"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "flight.throttle": null,
+      "flight.throttle-1": [
+        {
+          "control": "axis:left"
+        }
+      ],
+      "flight.throttle-2": [
+        {
+          "control": "axis:right"
+        }
+      ],
+      "flight.speedbrake": [
+        {
+          "control": "axis:thumb-push",
+          "range": "upper"
+        }
+      ]
+    }
+  },
+  "include": [
+    "flight.throttle-1",
+    "flight.throttle-2",
+    "flight.speedbrake",
+    "flight.reverse-thrust"
+  ]
+}

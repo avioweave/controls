@@ -1,0 +1,33 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/lighter-than-air/balloon",
+  "parent": "aircraft/lighter-than-air",
+  "name": "Hot-air balloon",
+  "description": "Burner up, vent down; no steering.",
+  "exclude": [
+    "flight.pitch",
+    "flight.yaw",
+    "flight.mixture",
+    "flight.prop",
+    "flight.trim-pitch",
+    "flight.trim-yaw"
+  ],
+  "cockpit": {
+    "designerPresets": [
+      "balloon"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "flight.throttle": [
+        {
+          "control": "key:Space",
+          "value": 1,
+          "mode": "push"
+        }
+      ],
+      "flight.brakes": null
+    }
+  }
+}

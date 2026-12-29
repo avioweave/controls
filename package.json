@@ -1,0 +1,42 @@
+{
+  "name": "@avioweave/controls",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AvioWeave Controls: configure every USB device and the keyboard, with bindings per vehicle type, import/export, and the shared vehicle cockpit config. Part of the AvioWeave family.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./cockpit-config": "./src/cockpit-config.js",
+    "./catalog": "./src/catalog.js",
+    "./format": "./src/format.js",
+    "./engine": "./src/engine.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser-app.mjs http://127.0.0.1:6177/ shots",
+    "catalog": "node scripts/build-catalog.mjs",
+    "defaults-doc": "node scripts/defaults-doc.mjs",
+    "sync-vendor": "node scripts/sync-vendor.mjs"
+  },
+  "keywords": [
+    "avioweave",
+    "webhid",
+    "webusb",
+    "gamepad",
+    "keyboard",
+    "bindings",
+    "flight-simulator",
+    "controls"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/controls.git"
+  },
+  "homepage": "https://avioweave.github.io/controls/",
+  "bugs": {
+    "url": "https://github.com/avioweave/controls/issues"
+  }
+}

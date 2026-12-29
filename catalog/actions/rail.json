@@ -1,0 +1,106 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "rail",
+  "label": "Locomotives",
+  "help": "Diesel and steam locomotive controls.",
+  "actions": [
+    {
+      "id": "rail.throttle",
+      "type": "switch",
+      "label": "Throttle notch",
+      "help": "Run 1 to run 8; next = one notch up.",
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "rail.regulator",
+      "type": "half-axis",
+      "label": "Regulator (steam)",
+      "help": "Steam regulator, 0 = shut. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "rail.cutoff",
+      "type": "axis",
+      "label": "Reverser cut-off (steam)",
+      "help": "-1 = full reverse, +1 = full forward. Holds its value.",
+      "spring": false,
+      "deadzone": 0,
+      "initial": 1
+    },
+    {
+      "id": "rail.automatic-brake",
+      "type": "half-axis",
+      "label": "Automatic (train) brake",
+      "help": "0 = release, 1 = full service. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "rail.independent-brake",
+      "type": "half-axis",
+      "label": "Independent (locomotive) brake",
+      "help": "0 = release, 1 = full. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "rail.emergency-brake",
+      "type": "button",
+      "label": "Emergency brake",
+      "help": "While held."
+    },
+    {
+      "id": "rail.reverser",
+      "type": "switch",
+      "label": "Reverser",
+      "help": "Direction lever; change it only when stopped.",
+      "positions": [
+        "reverse",
+        "neutral",
+        "forward"
+      ],
+      "initial": "forward"
+    },
+    {
+      "id": "rail.horn",
+      "type": "button",
+      "label": "Horn / whistle"
+    },
+    {
+      "id": "rail.bell",
+      "type": "toggle",
+      "label": "Bell"
+    },
+    {
+      "id": "rail.sander",
+      "type": "button",
+      "label": "Sander",
+      "help": "While held."
+    },
+    {
+      "id": "rail.switch-select",
+      "type": "step",
+      "label": "Choose switch ahead",
+      "help": "+1 = next switch, -1 = previous."
+    },
+    {
+      "id": "rail.switch-throw",
+      "type": "momentary",
+      "label": "Throw selected switch"
+    },
+    {
+      "id": "rail.headlight",
+      "type": "toggle",
+      "label": "Headlight"
+    }
+  ]
+}

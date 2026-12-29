@@ -1,0 +1,109 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/fixed-wing/light-single",
+  "parent": "aircraft/fixed-wing",
+  "name": "Light single (four-seat trainer)",
+  "description": "A classic single-engine trainer: throttle, propeller and mixture levers, fixed gear, key magnetos.",
+  "sim": {
+    "kinds": [
+      "plane"
+    ]
+  },
+  "cockpit": {
+    "designerPresets": [
+      "classic-trainer",
+      "glass-trainer"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "flight.gear": null,
+      "flight.mixture": [
+        {
+          "control": "key:Digit3",
+          "value": -0.5
+        },
+        {
+          "control": "key:Digit4",
+          "value": 0.5
+        }
+      ],
+      "flight.prop": [
+        {
+          "control": "key:Digit1",
+          "value": -0.5
+        },
+        {
+          "control": "key:Digit2",
+          "value": 0.5
+        }
+      ],
+      "engine.magnetos": [
+        {
+          "control": "key:KeyM",
+          "mode": "next",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ],
+      "engine.carb-heat": [
+        {
+          "control": "key:KeyH",
+          "modifiers": [
+            "key:AltLeft"
+          ]
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "flight.prop": [
+        {
+          "control": "axis:lever-2"
+        }
+      ],
+      "flight.mixture": [
+        {
+          "control": "axis:lever-3"
+        }
+      ],
+      "systems.cowl-flaps": [
+        {
+          "control": "axis:lever-4",
+          "mode": "threshold"
+        }
+      ],
+      "engine.carb-heat": [
+        {
+          "control": "axis:lever-5",
+          "mode": "threshold"
+        }
+      ]
+    },
+    "power-levers": {
+      "flight.prop": [
+        {
+          "control": "axis:prop"
+        }
+      ],
+      "flight.mixture": [
+        {
+          "control": "axis:mixture"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "flight.mixture": [
+        {
+          "control": "axis:rty3"
+        }
+      ],
+      "flight.prop": [
+        {
+          "control": "axis:rty4"
+        }
+      ]
+    }
+  }
+}

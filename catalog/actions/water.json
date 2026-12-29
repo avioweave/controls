@@ -1,0 +1,52 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "water",
+  "label": "Boats",
+  "help": "Canoes, steamboats and submarines.",
+  "actions": [
+    {
+      "id": "water.throttle",
+      "type": "axis",
+      "label": "Throttle / paddle",
+      "help": "+1 = ahead, -1 = astern.",
+      "deadzone": 0.05
+    },
+    {
+      "id": "water.rudder",
+      "type": "axis",
+      "label": "Rudder / steer",
+      "help": "Right = +1.",
+      "deadzone": 0.05,
+      "curve": 0.2
+    },
+    {
+      "id": "water.horn",
+      "type": "button",
+      "label": "Horn / whistle"
+    },
+    {
+      "id": "water.bell",
+      "type": "momentary",
+      "label": "Ring the bell"
+    },
+    {
+      "id": "water.stage",
+      "type": "toggle",
+      "label": "Landing stage (gangway)",
+      "help": "Raise or lower the steamboat's stage."
+    },
+    {
+      "id": "water.calliope",
+      "type": "toggle",
+      "label": "Calliope music"
+    },
+    {
+      "id": "water.dive",
+      "type": "axis",
+      "label": "Dive / surface",
+      "help": "Submarine: +1 = surface, -1 = dive.",
+      "deadzone": 0.05
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "camera",
+  "label": "Camera and view",
+  "help": "Looking around, zoom and camera choice.",
+  "actions": [
+    {
+      "id": "camera.look-x",
+      "type": "axis",
+      "label": "Look left/right",
+      "help": "Right = +1.",
+      "deadzone": 0.08
+    },
+    {
+      "id": "camera.look-y",
+      "type": "axis",
+      "label": "Look up/down",
+      "help": "Up = +1.",
+      "deadzone": 0.08
+    },
+    {
+      "id": "camera.look",
+      "type": "hat",
+      "label": "Look (hat)",
+      "help": "Eight-way look; center = straight ahead."
+    },
+    {
+      "id": "camera.zoom",
+      "type": "step",
+      "label": "Zoom in/out",
+      "help": "+1 = zoom in."
+    },
+    {
+      "id": "camera.toggle-view",
+      "type": "momentary",
+      "label": "Next camera (chase / cockpit)"
+    },
+    {
+      "id": "camera.recenter",
+      "type": "momentary",
+      "label": "Recenter view"
+    },
+    {
+      "id": "camera.look-behind",
+      "type": "button",
+      "label": "Look behind"
+    }
+  ]
+}

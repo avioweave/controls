@@ -1,0 +1,15 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/lighter-than-air",
+  "parent": "aircraft",
+  "name": "Lighter than air",
+  "description": "Airships and balloons.",
+  "exclude": [
+    "flight.flaps",
+    "flight.gear",
+    "flight.roll",
+    "flight.trim-roll"
+  ],
+  "bindings": {}
+}

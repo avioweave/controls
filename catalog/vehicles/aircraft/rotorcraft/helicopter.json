@@ -1,0 +1,14 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/rotorcraft/helicopter",
+  "parent": "aircraft/rotorcraft",
+  "name": "Helicopter",
+  "description": "A single-rotor helicopter.",
+  "cockpit": {
+    "designerPresets": [
+      "helicopter"
+    ]
+  },
+  "bindings": {}
+}

@@ -1,0 +1,18 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "water/boat/canoe",
+  "parent": "water/boat",
+  "name": "Canoe",
+  "description": "Paddle forward/back, steer.",
+  "exclude": [
+    "water.horn",
+    "water.bell"
+  ],
+  "sim": {
+    "kinds": [
+      "canoe"
+    ]
+  },
+  "bindings": {}
+}

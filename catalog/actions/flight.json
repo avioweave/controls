@@ -1,0 +1,178 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "flight",
+  "label": "Flight controls",
+  "help": "Stick, yoke, rudder, throttle and the levers every aircraft shares.",
+  "actions": [
+    {
+      "id": "flight.pitch",
+      "type": "axis",
+      "label": "Pitch",
+      "help": "Pull back = nose up (+1), push = nose down (-1).",
+      "deadzone": 0.03,
+      "curve": 0.2
+    },
+    {
+      "id": "flight.roll",
+      "type": "axis",
+      "label": "Roll",
+      "help": "Right = bank right (+1).",
+      "deadzone": 0.03,
+      "curve": 0.2
+    },
+    {
+      "id": "flight.yaw",
+      "type": "axis",
+      "label": "Yaw (rudder)",
+      "help": "Right pedal = nose right (+1).",
+      "deadzone": 0.05,
+      "curve": 0.1
+    },
+    {
+      "id": "flight.throttle",
+      "type": "half-axis",
+      "label": "Throttle (all engines)",
+      "help": "0 = idle, 1 = full power. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "flight.throttle-1",
+      "type": "half-axis",
+      "label": "Throttle 1",
+      "help": "Left or first engine.",
+      "spring": false
+    },
+    {
+      "id": "flight.throttle-2",
+      "type": "half-axis",
+      "label": "Throttle 2",
+      "help": "Right or second engine.",
+      "spring": false
+    },
+    {
+      "id": "flight.throttle-3",
+      "type": "half-axis",
+      "label": "Throttle 3",
+      "spring": false
+    },
+    {
+      "id": "flight.throttle-4",
+      "type": "half-axis",
+      "label": "Throttle 4",
+      "spring": false
+    },
+    {
+      "id": "flight.mixture",
+      "type": "half-axis",
+      "label": "Mixture",
+      "help": "1 = full rich, 0 = idle cutoff.",
+      "spring": false,
+      "initial": 1
+    },
+    {
+      "id": "flight.prop",
+      "type": "half-axis",
+      "label": "Propeller",
+      "help": "1 = high rpm (fine pitch).",
+      "spring": false,
+      "initial": 1
+    },
+    {
+      "id": "flight.flaps",
+      "type": "switch",
+      "label": "Flaps",
+      "help": "Flap setting in degrees; next = more flaps.",
+      "positions": [
+        0,
+        10,
+        20,
+        30
+      ]
+    },
+    {
+      "id": "flight.gear",
+      "type": "switch",
+      "label": "Landing gear",
+      "help": "Gear handle.",
+      "positions": [
+        "down",
+        "up"
+      ],
+      "initial": "down"
+    },
+    {
+      "id": "flight.trim-pitch",
+      "type": "axis",
+      "label": "Elevator trim",
+      "help": "+1 = nose up trim. Holds its value.",
+      "spring": false,
+      "deadzone": 0
+    },
+    {
+      "id": "flight.trim-roll",
+      "type": "axis",
+      "label": "Aileron trim",
+      "help": "+1 = right wing down. Holds its value.",
+      "spring": false,
+      "deadzone": 0
+    },
+    {
+      "id": "flight.trim-yaw",
+      "type": "axis",
+      "label": "Rudder trim",
+      "help": "+1 = nose right. Holds its value.",
+      "spring": false,
+      "deadzone": 0
+    },
+    {
+      "id": "flight.brake-left",
+      "type": "half-axis",
+      "label": "Left brake",
+      "help": "Left toe brake, 0 = released.",
+      "deadzone": 0.02
+    },
+    {
+      "id": "flight.brake-right",
+      "type": "half-axis",
+      "label": "Right brake",
+      "help": "Right toe brake, 0 = released.",
+      "deadzone": 0.02
+    },
+    {
+      "id": "flight.brakes",
+      "type": "button",
+      "label": "Brakes (both)",
+      "help": "Both wheel brakes while held."
+    },
+    {
+      "id": "flight.parking-brake",
+      "type": "toggle",
+      "label": "Parking brake"
+    },
+    {
+      "id": "flight.speedbrake",
+      "type": "half-axis",
+      "label": "Speed brake / spoilers",
+      "help": "0 = stowed, 1 = fully out.",
+      "spring": false
+    },
+    {
+      "id": "flight.reverse-thrust",
+      "type": "button",
+      "label": "Reverse thrust",
+      "help": "While held."
+    },
+    {
+      "id": "flight.autopilot",
+      "type": "toggle",
+      "label": "Autopilot on/off"
+    },
+    {
+      "id": "flight.autopilot-disconnect",
+      "type": "button",
+      "label": "Autopilot disconnect",
+      "help": "The red button on the stick or yoke."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "ground",
+  "label": "Ground vehicles",
+  "help": "Cars, trucks and other road vehicles.",
+  "actions": [
+    {
+      "id": "ground.steer",
+      "type": "axis",
+      "label": "Steering",
+      "help": "Right = +1.",
+      "deadzone": 0.04,
+      "curve": 0.25
+    },
+    {
+      "id": "ground.accelerate",
+      "type": "half-axis",
+      "label": "Accelerator",
+      "help": "0 = off the pedal.",
+      "deadzone": 0.02
+    },
+    {
+      "id": "ground.brake",
+      "type": "half-axis",
+      "label": "Brake pedal",
+      "help": "Also reverses when stopped, like the sim's S key.",
+      "deadzone": 0.02
+    },
+    {
+      "id": "ground.handbrake",
+      "type": "button",
+      "label": "Handbrake",
+      "help": "While held."
+    },
+    {
+      "id": "ground.shift",
+      "type": "step",
+      "label": "Gear shift up/down",
+      "help": "+1 = shift up, -1 = shift down."
+    },
+    {
+      "id": "ground.reverse",
+      "type": "toggle",
+      "label": "Reverse gear"
+    },
+    {
+      "id": "ground.horn",
+      "type": "button",
+      "label": "Horn"
+    },
+    {
+      "id": "ground.headlights",
+      "type": "toggle",
+      "label": "Headlights"
+    },
+    {
+      "id": "ground.snap-to-road",
+      "type": "toggle",
+      "label": "Snap to road",
+      "help": "Sim helper: keep the car on the road."
+    },
+    {
+      "id": "ground.look-back",
+      "type": "button",
+      "label": "Look back"
+    }
+  ]
+}

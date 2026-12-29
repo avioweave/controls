@@ -1,0 +1,19 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "common",
+  "label": "Every vehicle",
+  "help": "Actions any vehicle may have.",
+  "actions": [
+    {
+      "id": "common.doors",
+      "type": "toggle",
+      "label": "Doors / canopy"
+    },
+    {
+      "id": "common.respawn",
+      "type": "momentary",
+      "label": "Reset vehicle"
+    }
+  ]
+}

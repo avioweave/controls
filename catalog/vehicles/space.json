@@ -1,0 +1,12 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "space",
+  "parent": "base",
+  "name": "Spacecraft",
+  "description": "Six degrees of freedom.",
+  "domains": [
+    "space"
+  ],
+  "bindings": {}
+}

@@ -1,0 +1,27 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/sleigh",
+  "parent": "aircraft",
+  "name": "Holiday sleigh",
+  "description": "The sim's flying sleigh and reindeer.",
+  "exclude": [
+    "flight.flaps",
+    "flight.gear",
+    "flight.mixture",
+    "flight.prop",
+    "engine.magnetos",
+    "engine.carb-heat"
+  ],
+  "sim": {
+    "kinds": [
+      "santa"
+    ]
+  },
+  "cockpit": {
+    "designerPresets": [
+      "holiday-sleigh"
+    ]
+  },
+  "bindings": {}
+}

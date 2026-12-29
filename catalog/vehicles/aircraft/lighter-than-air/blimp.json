@@ -1,0 +1,14 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/lighter-than-air/blimp",
+  "parent": "aircraft/lighter-than-air",
+  "name": "Blimp",
+  "description": "A powered airship.",
+  "cockpit": {
+    "designerPresets": [
+      "blimp"
+    ]
+  },
+  "bindings": {}
+}

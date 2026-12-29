@@ -1,0 +1,39 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "water/submarine",
+  "parent": "water",
+  "name": "Submarine",
+  "description": "Dive and surface as well as steer.",
+  "cockpit": {
+    "designerPresets": [
+      "rc-submarine"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "water.dive": [
+        {
+          "control": "key:KeyF",
+          "value": -1
+        },
+        {
+          "control": "key:KeyR",
+          "value": 1
+        }
+      ]
+    },
+    "gamepad": {
+      "water.dive": [
+        {
+          "control": "axis:3",
+          "invert": true
+        }
+      ],
+      "camera.look-y": null
+    }
+  },
+  "include": [
+    "water.dive"
+  ]
+}

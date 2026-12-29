@@ -1,0 +1,137 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "water",
+  "parent": "base",
+  "name": "Watercraft",
+  "description": "Boats: throttle ahead/astern and rudder.",
+  "domains": [
+    "water"
+  ],
+  "exclude": [
+    "water.dive",
+    "water.stage",
+    "water.calliope"
+  ],
+  "bindings": {
+    "keyboard": {
+      "water.throttle": [
+        {
+          "control": "key:KeyS",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": -1
+        },
+        {
+          "control": "key:KeyW",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": 1
+        }
+      ],
+      "water.rudder": [
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
+        },
+        {
+          "control": "key:KeyD",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        }
+      ],
+      "water.horn": [
+        {
+          "control": "key:Space"
+        }
+      ],
+      "water.bell": [
+        {
+          "control": "key:KeyB"
+        }
+      ]
+    },
+    "gamepad": {
+      "water.throttle": [
+        {
+          "control": "axis:1",
+          "invert": true
+        }
+      ],
+      "water.rudder": [
+        {
+          "control": "axis:0"
+        }
+      ],
+      "water.horn": [
+        {
+          "control": "button:0"
+        }
+      ],
+      "water.bell": [
+        {
+          "control": "button:1"
+        }
+      ]
+    },
+    "yoke": {
+      "water.rudder": [
+        {
+          "control": "axis:roll"
+        }
+      ],
+      "water.throttle": [
+        {
+          "control": "axis:pitch",
+          "invert": true
+        }
+      ],
+      "water.horn": [
+        {
+          "control": "button:1"
+        }
+      ]
+    },
+    "rudder-pedals": {
+      "water.rudder": [
+        {
+          "control": "axis:rudder"
+        }
+      ]
+    },
+    "throttle-quadrant": {
+      "water.throttle": [
+        {
+          "control": "axis:lever-1",
+          "range": "full"
+        }
+      ]
+    },
+    "hotas-stick": {
+      "water.rudder": [
+        {
+          "control": "axis:twist"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "water.throttle": [
+        {
+          "control": "axis:left",
+          "range": "full"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "aircraft/rotorcraft/tilt-rotor",
+  "parent": "aircraft/rotorcraft",
+  "name": "Tilt-rotor (VTOL)",
+  "description": "Rotors that tilt from hover to forward flight.",
+  "cockpit": {
+    "designerPresets": [
+      "vtol"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "rotor.nacelle": [
+        {
+          "control": "key:Comma",
+          "value": -0.3
+        },
+        {
+          "control": "key:Period",
+          "value": 0.3
+        }
+      ],
+      "flight.parking-brake": null
+    },
+    "throttle-quadrant": {
+      "rotor.nacelle": [
+        {
+          "control": "axis:lever-3",
+          "range": "full"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "rotor.nacelle": [
+        {
+          "control": "axis:dial-g",
+          "range": "full"
+        }
+      ]
+    }
+  }
+}

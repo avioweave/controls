@@ -1,0 +1,36 @@
+{
+  "format": "avioweave-controls-actions",
+  "version": 1,
+  "domain": "rotor",
+  "label": "Rotorcraft",
+  "help": "Collective and rotor controls for helicopters, tilt-rotors and drones.",
+  "actions": [
+    {
+      "id": "rotor.collective",
+      "type": "half-axis",
+      "label": "Collective",
+      "help": "0 = down (minimum pitch), 1 = up. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "rotor.throttle",
+      "type": "half-axis",
+      "label": "Rotor throttle / power",
+      "help": "Engine throttle or drone power. Holds its value.",
+      "spring": false
+    },
+    {
+      "id": "rotor.nacelle",
+      "type": "axis",
+      "label": "Nacelle tilt",
+      "help": "Tilt-rotor: -1 = hover, +1 = forward flight.",
+      "spring": false,
+      "deadzone": 0
+    },
+    {
+      "id": "rotor.hover-hold",
+      "type": "toggle",
+      "label": "Hover hold / altitude hold"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "format": "avioweave-vehicle-type",
+  "version": 1,
+  "id": "rail/locomotive/steam",
+  "parent": "rail/locomotive",
+  "name": "Steam locomotive",
+  "description": "Regulator and reverser cut-off instead of notches; whistle.",
+  "exclude": [
+    "rail.throttle"
+  ],
+  "cockpit": {
+    "designerPresets": [
+      "steam-locomotive"
+    ]
+  },
+  "bindings": {
+    "keyboard": {
+      "rail.regulator": [
+        {
+          "control": "key:KeyS",
+          "value": -0.4
+        },
+        {
+          "control": "key:ArrowDown",
+          "value": -0.4
+        },
+        {
+          "control": "key:KeyW",
+          "value": 0.4
+        },
+        {
+          "control": "key:ArrowUp",
+          "value": 0.4
+        }
+      ],
+      "rail.cutoff": [
+        {
+          "control": "key:Comma",
+          "value": -0.5
+        },
+        {
+          "control": "key:Period",
+          "value": 0.5
+        }
+      ]
+    },
+    "gamepad": {
+      "rail.regulator": [
+        {
+          "control": "axis:1",
+          "value": 0.4,
+          "invert": true,
+          "mode": "rate"
+        }
+      ],
+      "rail.cutoff": [
+        {
+          "control": "axis:3",
+          "value": 0.5,
+          "invert": true,
+          "mode": "rate"
+        }
+      ],
+      "camera.look-y": null
+    },
+    "throttle-quadrant": {
+      "rail.regulator": [
+        {
+          "control": "axis:lever-1"
+        }
+      ],
+      "rail.cutoff": [
+        {
+          "control": "axis:lever-4",
+          "range": "full"
+        }
+      ]
+    },
+    "power-levers": {
+      "rail.regulator": [
+        {
+          "control": "axis:throttle"
+        }
+      ]
+    },
+    "hotas-throttle": {
+      "rail.regulator": [
+        {
+          "control": "axis:left"
+        }
+      ]
+    }
+  },
+  "include": [
+    "rail.regulator",
+    "rail.cutoff"
+  ]
+}
