@@ -2,6 +2,8 @@
 
 # AvioWeave Controls
 
+![AvioWeave Controls: Bindings for every vehicle. A flight yoke, a joystick, a keyboard and a game controller on a dark desk lit in blue.](docs/social-preview-640.jpg)
+
 Set up every controller you fly with, once, for every kind of vehicle: USB yokes, rudder pedals, throttle
 quadrants, HOTAS, lever boxes, knobs, autopilot/radio/switch panels, game controllers, any other joystick, and the
 keyboard and mouse. Pick a vehicle type (light single, fighter jet, helicopter, car, diesel locomotive, steamboat,
@@ -11,8 +13,8 @@ setup with you as a file.
 **Open it:** https://avioweave.github.io/controls/ (Chrome or Edge on a computer for USB devices; the keyboard and
 game controllers work in any modern browser). Add `?mock=1` to try it with pretend devices.
 
-The [AvioWeave Sim](https://avioweave.github.io/sim/) reads the same saved setup, so whatever you bind here is what
-the sim uses. Part of the AvioWeave family.
+The [AvioWeave Sim](https://avioweave.github.io/sim/) (v0.3.2 and later) reads the same saved setup, so whatever you
+bind here is what the sim uses. Part of the AvioWeave family.
 
 **See the family together:** [AvioWeave Sim](https://github.com/avioweave/sim) is a browser sim where you drive
 and fly a real county (Warren County, Virginia). Live demo: https://avioweave.github.io/sim/
@@ -20,6 +22,8 @@ and fly a real county (Warren County, Virginia). Live demo: https://avioweave.gi
 All AvioWeave libraries: https://github.com/avioweave
 
 ## What you can do
+
+![The Bindings tab for the light single: pitch, roll, yaw, throttle, mixture, propeller, flaps and trim, each with its keyboard and game controller inputs as chips, a Bind button per action, and the devices list on the left.](docs/screenshot-bindings.jpg)
 
 - **Bindings per vehicle type.** Every vehicle type starts with a set of defaults that make sense for it (W/S pitch in
   a plane, accelerate/brake in a car, throttle notches in a locomotive), for the keyboard, a game controller, a yoke
@@ -171,4 +175,5 @@ Node load it the same way) and `npm run defaults-doc`. The tests fail if either 
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). The AvioWeave name and icon are covered by the logo terms in
-[avioweave/brand-kit TRADEMARKS.md](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md).
+[avioweave/brand-kit TRADEMARKS.md](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md), and so is the
+social preview banner (`docs/social-preview*.jpg`).
