@@ -91,7 +91,7 @@ The full table for every vehicle type and device is [docs/DEFAULTS.md](docs/DEFA
 | Fighter jet | as the light single, plus G gear, B/V speed brake, Tab afterburner |
 | Helicopter | as above, Shift/Ctrl collective |
 | Car | W accelerate, S brake, A/D steer, Space handbrake, X reverse, Q/E gear down/up, T snap to road |
-| Diesel locomotive | W/S throttle notch up/down, ; ' train brake, [ ] locomotive brake, Space emergency brake, X reverser, V horn, B bell, Q/E pick the switch ahead, F throw it |
+| Diesel locomotive | W/S throttle notch up/down, ; ' train brake, [ ] locomotive brake, Space emergency brake, X reverser, V horn, B bell, A/D (or Q/E) pick the way at the next switch, F throw it |
 | Steamboat | W/S telegraph, A/D rudder, Space whistle, B bell, L landing stage, O calliope |
 | Spaceship | W/S pitch, Q/E roll, arrows yaw, A/D slide, R/F up/down, Shift/Ctrl forward/back, Tab boost |
 

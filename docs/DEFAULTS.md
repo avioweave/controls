@@ -2936,7 +2936,7 @@ Contents: [Any vehicle](#type-base), [Aircraft](#type-aircraft), [Fixed-wing air
 | Horn / whistle | V | rail |
 | Bell | B | rail |
 | Sander | Alt+X | rail |
-| Choose switch ahead | E (+1), Q (-1) | rail |
+| Choose switch ahead | D (+1), Right (+1), E (+1), A (-1), Left (-1), Q (-1) | rail |
 | Throw selected switch | F | rail |
 | Headlight | Alt+L | rail |
 
@@ -3035,7 +3035,7 @@ Contents: [Any vehicle](#type-base), [Aircraft](#type-aircraft), [Fixed-wing air
 | Horn / whistle | V | rail |
 | Bell | B | rail |
 | Sander | Alt+X | rail |
-| Choose switch ahead | E (+1), Q (-1) | rail |
+| Choose switch ahead | D (+1), Right (+1), E (+1), A (-1), Left (-1), Q (-1) | rail |
 | Throw selected switch | F | rail |
 | Headlight | Alt+L | rail |
 
@@ -3134,7 +3134,7 @@ Contents: [Any vehicle](#type-base), [Aircraft](#type-aircraft), [Fixed-wing air
 | Horn / whistle | V | rail |
 | Bell | B | rail |
 | Sander | Alt+X | rail |
-| Choose switch ahead | E (+1), Q (-1) | rail |
+| Choose switch ahead | D (+1), Right (+1), E (+1), A (-1), Left (-1), Q (-1) | rail |
 | Throw selected switch | F | rail |
 | Headlight | Alt+L | rail |
 
@@ -3232,7 +3232,7 @@ Contents: [Any vehicle](#type-base), [Aircraft](#type-aircraft), [Fixed-wing air
 | Horn / whistle | V | rail |
 | Bell | B | rail |
 | Sander | Alt+X | rail |
-| Choose switch ahead | E (+1), Q (-1) | rail |
+| Choose switch ahead | D (+1), Right (+1), E (+1), A (-1), Left (-1), Q (-1) | rail |
 | Throw selected switch | F | rail |
 | Headlight | Alt+L | rail |
 | Regulator (steam) | S (-0.4), Down (-0.4), W (+0.4), Up (+0.4) | rail/locomotive/steam |

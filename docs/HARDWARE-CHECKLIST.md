@@ -3,7 +3,7 @@
 The headless tests drive every device family through **its own library's pretend device** (the same mocks each
 library tests with) and a fake Gamepad API controller. None of that proves real hardware. Please try these with
 the real units in Chrome on the Mac, at https://avioweave.github.io/controls/ (Cmd+Shift+R first; the Help tab and
-the status line say "AvioWeave Controls 0.1.0 ready").
+the status line say "AvioWeave Controls 0.1.1 ready" or later).
 
 Exercised in tests through library fakes (not real hardware yet): yoke (two at once), rudder pedals, HOTAS stick and
 throttle, throttle quadrant, lever box (power levers), knob (WebUSB), multi panel, radio panel, switch panel,

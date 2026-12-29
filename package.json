@@ -1,6 +1,6 @@
 {
   "name": "@avioweave/controls",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "AvioWeave Controls: configure every USB device and the keyboard, with bindings per vehicle type, import/export, and the shared vehicle cockpit config. Part of the AvioWeave family.",
   "type": "module",

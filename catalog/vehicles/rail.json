@@ -87,8 +87,24 @@
       ],
       "rail.switch-select": [
         {
+          "control": "key:KeyD",
+          "value": 1
+        },
+        {
+          "control": "key:ArrowRight",
+          "value": 1
+        },
+        {
           "control": "key:KeyE",
           "value": 1
+        },
+        {
+          "control": "key:KeyA",
+          "value": -1
+        },
+        {
+          "control": "key:ArrowLeft",
+          "value": -1
         },
         {
           "control": "key:KeyQ",

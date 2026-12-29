@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Rail: A/D and the arrow keys also pick the way at the next switch (as in the AvioWeave Sim), beside Q/E.
+
 ## 0.1.0
 
 First release.

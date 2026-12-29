@@ -1,5 +1,5 @@
 // AvioWeave Controls: configure every USB device and the keyboard, per vehicle type, for AvioWeave sims.
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 export { createControls, Controls, defaultAdapters } from './runtime.js';
 export { Catalog, CatalogError, createCatalog, defaultCatalog, ROOT_TYPE } from './catalog.js';
