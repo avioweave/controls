@@ -2,6 +2,9 @@
 
 # AvioWeave Controls
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 ![AvioWeave Controls: Bindings for every vehicle. A flight yoke, a joystick, a keyboard and a game controller on a dark desk lit in blue.](docs/social-preview-640.jpg)
 
 Set up every controller you fly with, once, for every kind of vehicle: USB yokes, rudder pedals, throttle
